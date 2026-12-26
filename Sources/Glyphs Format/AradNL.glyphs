@@ -1,5 +1,4 @@
 {
-.appVersion = FontCreator15.0.0.3039;
 .formatVersion = 3;
 axes = (
 {
@@ -26,22 +25,468 @@ value = 1;
 name = "Axis Mappings";
 value = {
 wght = {
-100 = 100;
-1000 = 1000;
-200 = 200;
-300 = 300;
-400 = 400;
-500 = 433;
-600 = 493;
-700 = 580;
-800 = 705;
-900 = 847;
+"100" = 100;
+"1000" = 1000;
+"200" = 200;
+"300" = 300;
+"400" = 400;
+"500" = 433;
+"600" = 493;
+"700" = 580;
+"800" = 705;
+"900" = 847;
 };
 };
 },
 {
 name = "Variable Font Origin";
 value = m004;
+},
+{
+name = glyphOrder;
+value = (
+.notdef,
+.null,
+nonmarkingreturn,
+space,
+nbspace,
+zwnj,
+"rialsign-arab.isol",
+"percentsign-arab",
+"fivepointedstar-arab",
+arabiccomma,
+arabicsemicolon,
+arabicquestionmark,
+"decimalseparator-arab",
+"thousandsseparator-arab",
+"symboldotaccentmod-arab",
+"symboldotbelowmod-arab",
+"symboltwodotsabovemod-arab",
+"symboltwodotsbelowmod-arab",
+"symbolthreedotsabovemod-arab",
+"symbolthreedotspointingdownwardsbelowmod-arab",
+uniE000,
+"hamza-arab",
+"alef-arab.rlig",
+"alef-arab.fina.short",
+"alef-arab",
+"alef-arab.fina",
+"alefmaddaabove-arab",
+"alefmaddaabove-arab.fina",
+"alefhamzaabove-arab",
+"highhamzaalef-arab",
+"alefhamzabelow-arab",
+"alefhamzabelow-arab.fina",
+arabictatweelmod,
+"dotlessbeh-arab.fina",
+"uighurkazakhkirghizalefmaksura-arab.init",
+"uighurkazakhkirghizalefmaksura-arab.medi",
+uniE002,
+uniE003,
+uniE006,
+uniE007,
+"beh-arab",
+"beh-arab.fina",
+"beh-arab.init",
+"beh-arab.medi",
+"beh-arab.init.1",
+"beh-arab.medi.1",
+"teh-arab",
+"teh-arab.fina",
+"teh-arab.init",
+"teh-arab.medi",
+"teh-arab.init.1",
+"teh-arab.medi.1",
+"theh-arab",
+"theh-arab.fina",
+"theh-arab.init",
+"theh-arab.medi",
+"theh-arab.init.1",
+"theh-arab.medi.1",
+"peh-arab",
+"peh-arab.fina",
+"peh-arab.init",
+"peh-arab.medi",
+"peh-arab.init.1",
+"peh-arab.medi.1",
+"peh-arab.init.2",
+"peh-arab.medi.2",
+"hah-arab",
+"hah-arab.fina",
+"hah-arab.init",
+"hah-arab.medi",
+"jeem-arab",
+"jeem-arab.fina",
+"jeem-arab.init",
+"jeem-arab.medi",
+"tcheh-arab",
+"tcheh-arab.fina",
+"tcheh-arab.init",
+"tcheh-arab.medi",
+"khah-arab",
+"khah-arab.fina",
+"khah-arab.init",
+"khah-arab.medi",
+"dal-arab",
+"dal-arab.fina",
+"thal-arab",
+"thal-arab.fina",
+"reh-arab",
+"reh-arab.fina",
+"zain-arab",
+"zain-arab.fina",
+"jeh-arab",
+"jeh-arab.fina",
+"seen-arab",
+"seen-arab.fina",
+"seen-arab.init",
+"seen-arab.medi",
+"sheen-arab",
+"sheen-arab.fina",
+"sheen-arab.init",
+"sheen-arab.medi",
+"sad-arab",
+"sad-arab.fina",
+"sad-arab.init",
+"sad-arab.medi",
+"dad-arab",
+"dad-arab.fina",
+"dad-arab.init",
+"dad-arab.medi",
+"tah-arab",
+"tah-arab.fina",
+"tah-arab.init",
+"tah-arab.medi",
+"zah-arab",
+"zah-arab.fina",
+"zah-arab.init",
+"zah-arab.medi",
+"ain-arab",
+"ain-arab.fina",
+"ain-arab.init",
+"ain-arab.medi",
+"ghain-arab",
+"ghain-arab.fina",
+"ghain-arab.init",
+"ghain-arab.medi",
+"dotlessfeh-arab",
+"dotlessfeh-arab.fina",
+"dotlessfeh-arab.init",
+"dotlessfeh-arab.medi",
+"feh-arab",
+"feh-arab.fina",
+"feh-arab.init",
+"feh-arab.medi",
+"veh-arab",
+"veh-arab.fina",
+"veh-arab.init",
+"veh-arab.medi",
+"dotlessqaf-arab",
+"dotlessqaf-arab.fina",
+"qaf-arab",
+"qaf-arab.fina",
+"qaf-arab.init",
+"qaf-arab.medi",
+"keheh-arab",
+"keheh-arab.fina",
+"keheh-arab.init",
+"keheh-arab.medi",
+uniE021,
+uniE022,
+"kaf-arab",
+"kaf-arab.fina",
+"kaf-arab.init",
+"kaf-arab.medi",
+"gaf-arab",
+"gaf-arab.fina",
+"gaf-arab.init",
+"gaf-arab.medi",
+"lam-arab",
+"lam-arab.fina",
+"lam-arab.init",
+"lam-arab.medi",
+"meem-arab",
+"meem-arab.fina",
+"meem-arab.init",
+"meem-arab.medi",
+"noonghunna-arab",
+"noonghunna-arab.fina",
+"noon-arab",
+"noon-arab.fina",
+"noon-arab.init",
+"noon-arab.medi",
+"waw-arab",
+"waw-arab.fina",
+"heh-arab",
+"heh-arab.fina",
+"heh-arab.init",
+"heh-arab.medi",
+"hehgoal-arab",
+"hehgoal-arab.fina",
+"hehgoal-arab.medi",
+"hehgoal-arab.init",
+"hehyehabove-arab",
+"hehyehabove-arab.fina",
+"hehgoalhamzaabove-arab",
+"hehgoalhamzaabove-arab.fina",
+"hehgoal_arabichamzacomb-arab.fina",
+"tehmarbuta-arab",
+"tehmarbuta-arab.fina",
+"tehmarbutagoal-arab",
+"tehmarbutagoal-arab.fina",
+"hehdoachashmee-arab",
+"hehdoachashmee-arab.init",
+"hehdoachashmee-arab.fina",
+"hehdoachashmee-arab.medi",
+"alefmaksura-arab",
+"farsiyeh-arab.fina",
+"yeh-arab",
+"yeh-arab.fina",
+"farsiyeh-arab.init",
+"farsiyeh-arab.medi",
+"farsiyeh-arab.init.1",
+"farsiyeh-arab.medi.1",
+"farsiyeh-arab.init.2",
+"farsiyeh-arab.medi.2",
+"yehhamzaabove-arab",
+"yehhamzaabove-arab.fina",
+"yehhamzaabove-arab.init",
+"yehhamzaabove-arab.medi",
+"yehbarree-arab",
+"yehbarree-arab.fina",
+"yehbarreehamzaabove-arab",
+"yehbarreehamzaabove-arab.fina",
+"yehbarree-arab.2.fina",
+"yehbarreehamzaabove-arab.2.fina",
+"alef_lam-arab.init",
+"alef_lam-arab.medi",
+"lamalef-arab.isol",
+"lamalef-arab.fina",
+"lamalefmaddaabove-arab.isol",
+"lamalefmaddaabove-arab.fina",
+"lamalefhamzaabove-arab.isol",
+"lamalefhamzaabove-arab.fina",
+"lamalefhamzabelow-arab.isol",
+"lamalefhamzabelow-arab.fina",
+"lam_lam_heh-arab",
+"allah-arab.isol",
+"extendedarabicindiczero-arab",
+"extendedarabicindicone-arab",
+"extendedarabicindictwo-arab",
+"extendedarabicindicthree-arab",
+"extendedarabicindicfour-arab",
+"extendedarabicindicfive-arab",
+"extendedarabicindicsix-arab",
+"extendedarabicindicseven-arab",
+"extendedarabicindiceight-arab",
+"extendedarabicindicnine-arab",
+"arabicindiczero-arab",
+"arabicindicone-arab",
+"arabicindictwo-arab",
+"arabicindicthree-arab",
+"arabicindicfour-arab",
+"arabicindicfive-arab",
+"arabicindicsix-arab",
+"arabicindicseven-arab",
+"arabicindiceight-arab",
+"arabicindicnine-arab",
+uniE127,
+arabichamzacomb,
+arabichamzabelowcomb,
+arabicfathacomb,
+arabickasracomb,
+arabicdammacomb,
+arabicdammatancomb,
+arabicshaddacomb,
+arabicalefcomb,
+"alefcomb-arab",
+arabicsukuncomb,
+arabicfathatancomb,
+arabickasratancomb,
+arabicmaddahcomb,
+uniE054,
+"farsiyeh-arab.fina.1",
+"yeh-arab.fina.1",
+"yehhamzaabove-arab.fina.1",
+uniE069,
+uniE094,
+ornateparenleft,
+ornateparenright,
+"wawhamzaabove-arab",
+"wawhamzaabove-arab.fina",
+"rreh-arab",
+"rreh-arab.fina",
+"tteh-arab",
+"tteh-arab.fina",
+"tteh-arab.init",
+"tteh-arab.medi",
+"alefwasla-arab",
+"alefwasla-arab.fina",
+"aleffathatan-arab.isol",
+"aleffathatan-arab.fina",
+"rehsmallvbelow-arab",
+"rehsmallvbelow-arab.fina",
+"tteh-arab.init.1",
+"tteh-arab.medi.1",
+"yehsmallv-arab",
+"vowelsignsmallvcomb-arab",
+"vowelsigninvertedsmallvcomb-arab",
+uE055,
+"smallhightahcomb-arab",
+"yehsmallv-arab.fina",
+"yehsmallv-arab.init",
+"yehsmallv-arab.medi",
+"yehsmallv-arab.init.1",
+"yehsmallv-arab.init.2",
+"yehsmallv-arab.medi.1",
+"yehsmallv-arab.medi.2",
+"kirghizyu-arab.fina",
+"kirghizyu-arab",
+"oe-arab.fina",
+"oe-arab",
+"u-arab.fina",
+"u-arab",
+"reh-arab.rlig",
+"reh-arab.fina.1",
+"zain-arab.rlig",
+"zain-arab.fina.1",
+"jeh-arab.rlig",
+"jeh-arab.fina.1",
+"rreh-arab.rlig",
+"rreh-arab.fina.1",
+"rehsmallvbelow-arab.rlig",
+"rehsmallvbelow-arab.fina.1",
+"ddal-arab",
+"ddal-arab.fina",
+"lamsmallv-arab",
+"lamsmallv-arab.fina",
+"lamsmallv-arab.init",
+"lamsmallv-arab.medi",
+"fullstop-arab",
+"swashkaf-arab",
+"swashkaf-arab.fina",
+"kaf-arab.init.1",
+"kaf-arab.medi.1",
+"extendedarabicindicfour-arab.locl",
+"extendedarabicindicseven-arab.locl",
+"yehsmallv-arab.fina.1",
+uE060,
+uE061,
+"peh-arab.init.3",
+"peh-arab.medi.3",
+"farsiyeh-arab.init.3",
+"farsiyeh-arab.medi.3",
+"yehsmallv-arab.init.3",
+"yehsmallv-arab.medi.3",
+uE076,
+uE077,
+uE105,
+uE108,
+zwj,
+lefttorightmark,
+righttoleftmark,
+zerowidthspace,
+hairspace,
+thinspace,
+"dotlessbeh-arab",
+"lam_alefwasla-arab.isol",
+"lam_alefwasla-arab.fina",
+"lam_aleffathatan-arab.isol",
+"lam_aleffathatan-arab.fina",
+"lamsmallv_alef-arab.isol",
+"lamsmallv_alef-arab.fina",
+"lamsmallv_alef-arab.isol.1",
+"lamsmallv_alef-arab.fina.1",
+"lamsmallv_alefmaddaabove-arab.isol",
+"lamsmallv_alefmaddaabove-arab.fina",
+"lamsmallv_highhamzaalef-arab.init",
+"lamsmallv_highhamzaalef-arab.medi",
+"lamsmallv_alefhamzabelow-arab.isol",
+"lamsmallv_alefhamzabelow-arab.fina",
+"lamsmallv_alefwasla-arab.isol",
+"lamsmallv-arab.medi.1",
+"lamsmallv_aleffathatan-arab.isol",
+"lamsmallv_aleffathatan-arab.fina",
+"extendedarabicindiczero-arab.tnum",
+"extendedarabicindicone-arab.tnum",
+"extendedarabicindictwo-arab.tnum",
+"extendedarabicindicthree-arab.tnum",
+"extendedarabicindicfour-arab.tnum",
+"extendedarabicindicfive-arab.tnum",
+"extendedarabicindicsix-arab.tnum",
+"extendedarabicindicseven-arab.tnum",
+"extendedarabicindiceight-arab.tnum",
+"extendedarabicindicnine-arab.tnum",
+"arabicindiczero-arab.tnum",
+"arabicindicone-arab.tnum",
+"arabicindictwo-arab.tnum",
+"arabicindicthree-arab.tnum",
+"arabicindicfour-arab.tnum",
+"arabicindicfive-arab.tnum",
+"arabicindicsix-arab.tnum",
+"arabicindicseven-arab.tnum",
+"arabicindiceight-arab.tnum",
+"arabicindicnine-arab.tnum",
+"extendedarabicindicfour-arab.locl.1",
+"extendedarabicindicseven-arab.locl.1",
+"percentsign-arab.tnum",
+"thousandsseparator-arab.tnum",
+"decimalseparator-arab.tnum",
+uE1E4,
+uE130,
+uE2C3,
+uE2C4,
+"keheh-arab.init.1",
+"keheh-arab.medi.1",
+"gaf-arab.init.1",
+"gaf-arab.medi.1",
+parenleft,
+parenright,
+period,
+colon,
+uE004,
+uE005,
+uE001,
+uE008,
+uE009,
+uE011,
+"gaf-arab.ss02",
+"gaf-arab.fina.1",
+"gaf-arab.init.2",
+"gaf-arab.medi.2",
+"reh_farsiyeh_alef_lam_hamza-arab.init",
+"teh_waw_meem_alef_noon-arab.init.1",
+"teh_waw_meem_alef_noon_hamza-arab.init.1",
+"teh_waw_meem_alef_noon_hamza_hamza-arab.init.1",
+"teh_waw_meem_alef_noon_hamza_hamza_hamza-arab.init.1",
+uE140,
+"reh_farsiyeh_alef_lam_hamza_hamza-arab.init",
+"dal_period_alefhamzabelow-arab.ss04",
+"highhamza-arab",
+uE010,
+"smallhighdotlessheadofkhahcomb-arab",
+arabichamzacomb.rlig,
+arabichamzabelowcomb.rlig,
+arabicfathacomb.rlig,
+arabickasracomb.rlig,
+arabicdammacomb.rlig,
+arabicdammatancomb.rlig,
+arabicshaddacomb.rlig,
+arabicalefcomb.rlig,
+"alefcomb-arab.rlig",
+arabicsukuncomb.rlig,
+arabicfathatancomb.rlig,
+arabickasratancomb.rlig,
+"smallhighdotlessheadofkhahcomb-arab.rlig",
+uE213,
+uE214,
+uE215,
+uE216,
+uE217,
+uE218,
+uE219,
+uE220
+);
 }
 );
 date = "2024-04-26 18:30:00";
@@ -1794,12 +2239,12 @@ name = Thin;
 glyphs = (
 {
 glyphname = .notdef;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1150,0,l),
 (150,0,l),
@@ -1808,7 +2253,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (250,1300,l),
 (250,100,l),
@@ -1831,7 +2275,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1229,0,l),
 (71,0,l),
@@ -1840,7 +2283,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (407,1064,l),
 (407,336,l),
@@ -1855,6 +2297,7 @@ width = 1300;
 },
 {
 glyphname = .null;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -1875,6 +2318,7 @@ unicode = 0;
 },
 {
 glyphname = nonmarkingreturn;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -1895,6 +2339,7 @@ unicode = 13;
 },
 {
 glyphname = space;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -1917,6 +2362,7 @@ unicode = 32;
 },
 {
 glyphname = nbspace;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -1939,6 +2385,7 @@ unicode = 160;
 },
 {
 glyphname = zwnj;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -1959,12 +2406,12 @@ unicode = 8204;
 },
 {
 glyphname = "rialsign-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2580,-477,l),
 (2612,-471,l),
@@ -1981,7 +2428,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1778,-519,l),
 (1778,-434,l),
@@ -1990,7 +2436,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1315,1453,l),
 (1890,1513,l),
@@ -2056,7 +2501,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2807,-73,l),
 (3033,-23,l),
@@ -2073,7 +2517,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1843,-506,l),
 (1843,-145,l),
@@ -2082,7 +2525,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1126,1484,l),
 (2271,1593,l),
@@ -2141,12 +2583,12 @@ unicode = 65020;
 },
 {
 glyphname = "percentsign-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (254,-11,l),
 (1018,1220,l),
@@ -2155,7 +2597,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (230,1146,cs),
 (197,1146,o),
@@ -2172,7 +2613,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (996,207,cs),
 (963,207,o),
@@ -2203,7 +2643,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (522,-39,l),
 (1133,1424,l),
@@ -2212,7 +2651,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (347,1452,cs),
 (205,1452,o),
@@ -2229,7 +2667,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (993,587,cs),
 (851,587,o),
@@ -2253,12 +2690,12 @@ unicode = 1642;
 },
 {
 glyphname = "fivepointedstar-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (554,767,l),
 (171,767,l),
@@ -2287,7 +2724,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (518,856,l),
 (91,856,l),
@@ -2309,12 +2745,12 @@ unicode = 1645;
 },
 {
 glyphname = arabiccomma;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (420,115,cs),
 (420,196,o),
@@ -2353,7 +2789,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (641,290,cs),
 (641,472,o),
@@ -2385,6 +2820,7 @@ unicode = 1548;
 },
 {
 glyphname = arabicsemicolon;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -2431,12 +2867,12 @@ unicode = 1563;
 },
 {
 glyphname = arabicquestionmark;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (615,385,q),
 (556,385,l),
@@ -2473,7 +2909,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (641,0,l),
 (527,0,l),
@@ -2496,7 +2931,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (838,501,q),
 (388,501,l),
@@ -2533,7 +2967,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (842,0,l),
 (388,0,l),
@@ -2549,12 +2982,12 @@ unicode = 1567;
 },
 {
 glyphname = "decimalseparator-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (47,-402,l),
 (393,360,l),
@@ -2577,7 +3010,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (278,-448,l),
 (681,442,l),
@@ -2593,12 +3025,12 @@ unicode = 1643;
 },
 {
 glyphname = "thousandsseparator-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (171,-208,l),
 (194,-195,l),
@@ -2629,7 +3061,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (181,-386,l),
 (315,-313,l),
@@ -2653,6 +3084,7 @@ unicode = 1644;
 },
 {
 glyphname = "symboldotaccentmod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -2666,7 +3098,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-42,c),
 (23,-19,o),
@@ -2696,7 +3127,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,0,c),
 (66,41,o),
@@ -2726,7 +3156,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-77,c),
 (54,-23,o),
@@ -2756,7 +3185,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,0,c),
 (166,113,o),
@@ -2778,7 +3206,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,0,c),
 (66,41,o),
@@ -2808,7 +3235,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,0,c),
 (166,113,o),
@@ -2838,7 +3264,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (223,0,c),
 (223,153,o),
@@ -2868,7 +3293,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (223,0,c),
 (223,153,o),
@@ -2898,7 +3322,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-80,c),
 (63,-17,o),
@@ -2921,6 +3344,7 @@ unicode = 64434;
 },
 {
 glyphname = "symboldotbelowmod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -2934,7 +3358,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-136,c),
 (23,-114,o),
@@ -2964,7 +3387,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -2994,7 +3416,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-348,c),
 (54,-294,o),
@@ -3024,7 +3445,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-273,c),
 (166,-160,o),
@@ -3046,7 +3466,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -3076,7 +3495,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-266,c),
 (166,-160,o),
@@ -3106,7 +3524,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (223,-371,c),
 (223,-218,o),
@@ -3136,7 +3553,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-420,c),
 (63,-357,o),
@@ -3166,7 +3582,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (223,-371,c),
 (223,-218,o),
@@ -3189,6 +3604,7 @@ unicode = 64435;
 },
 {
 glyphname = "symboltwodotsabovemod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -3202,7 +3618,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-161,-42,c),
 (-138,-19,o),
@@ -3219,7 +3634,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (161,-42,c),
 (184,-19,o),
@@ -3249,7 +3663,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (10,0,c),
 (11,30,o),
@@ -3266,7 +3679,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (254,0,c),
 (255,30,o),
@@ -3296,7 +3708,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-67,c),
 (-129,-16,o),
@@ -3313,7 +3724,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-67,c),
 (231,-16,o),
@@ -3343,7 +3753,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,100,o),
@@ -3360,7 +3769,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (336,100,o),
@@ -3382,7 +3790,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-86,0,c),
 (-86,41,o),
@@ -3399,7 +3806,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (218,0,c),
 (218,41,o),
@@ -3429,7 +3835,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-51,0,c),
 (-51,100,o),
@@ -3446,7 +3851,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,0,c),
 (336,100,o),
@@ -3476,7 +3880,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (32,141,o),
@@ -3493,7 +3896,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,0,c),
 (366,141,o),
@@ -3523,7 +3925,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-191,-65,c),
 (-128,-3,o),
@@ -3540,7 +3941,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (191,-65,c),
 (254,-3,o),
@@ -3570,7 +3970,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (32,141,o),
@@ -3587,7 +3986,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,0,c),
 (366,141,o),
@@ -3617,7 +4015,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,100,o),
@@ -3634,7 +4031,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (336,100,o),
@@ -3664,7 +4060,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-67,c),
 (-129,-16,o),
@@ -3681,7 +4076,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-67,c),
 (231,-16,o),
@@ -3711,7 +4105,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,100,o),
@@ -3728,7 +4121,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (336,100,o),
@@ -3751,6 +4143,7 @@ unicode = 64436;
 },
 {
 glyphname = "symboltwodotsbelowmod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -3764,7 +4157,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-161,-136,c),
 (-138,-114,o),
@@ -3781,7 +4173,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (161,-136,c),
 (184,-114,o),
@@ -3811,7 +4202,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (10,-85,c),
 (11,-35,o),
@@ -3828,7 +4218,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (254,-85,c),
 (255,-35,o),
@@ -3858,7 +4247,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-333,c),
 (-129,-282,o),
@@ -3875,7 +4263,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-333,c),
 (231,-282,o),
@@ -3905,7 +4292,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-261,c),
 (20,-166,o),
@@ -3922,7 +4308,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,-261,c),
 (336,-166,o),
@@ -3944,7 +4329,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-86,-102,c),
 (-86,-61,o),
@@ -3961,7 +4345,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (218,-101,c),
 (218,-60,o),
@@ -3991,7 +4374,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-51,-271,c),
 (-51,-149,o),
@@ -4008,7 +4390,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,-271,c),
 (336,-149,o),
@@ -4038,7 +4419,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-362,c),
 (32,-221,o),
@@ -4055,7 +4435,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,-362,c),
 (366,-221,o),
@@ -4085,7 +4464,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-191,-430,c),
 (-128,-367,o),
@@ -4102,7 +4480,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (191,-430,c),
 (254,-367,o),
@@ -4132,7 +4509,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-362,c),
 (32,-221,o),
@@ -4149,7 +4525,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,-362,c),
 (366,-221,o),
@@ -4179,7 +4554,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-261,c),
 (20,-166,o),
@@ -4196,7 +4570,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,-261,c),
 (336,-166,o),
@@ -4226,7 +4599,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-261,c),
 (20,-166,o),
@@ -4243,7 +4615,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,-261,c),
 (336,-166,o),
@@ -4273,7 +4644,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-333,c),
 (-129,-282,o),
@@ -4290,7 +4660,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-333,c),
 (231,-282,o),
@@ -4313,6 +4682,7 @@ unicode = 64437;
 },
 {
 glyphname = "symbolthreedotsabovemod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -4326,7 +4696,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-161,-42,c),
 (-138,-19,o),
@@ -4343,7 +4712,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (161,-42,c),
 (184,-19,o),
@@ -4360,7 +4728,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,234,c),
 (23,256,o),
@@ -4390,7 +4757,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-67,c),
 (-132,-19,o),
@@ -4407,7 +4773,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-67,c),
 (228,-19,o),
@@ -4424,7 +4789,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,277,c),
 (44,321,o),
@@ -4454,7 +4818,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (10,0,c),
 (11,30,o),
@@ -4471,7 +4834,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (254,0,c),
 (255,30,o),
@@ -4488,7 +4850,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,286,c),
 (66,327,o),
@@ -4518,7 +4879,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,103,o),
@@ -4535,7 +4895,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (337,103,o),
@@ -4552,7 +4911,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,376,c),
 (135,476,o),
@@ -4574,7 +4932,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-86,0,c),
 (-86,41,o),
@@ -4591,7 +4948,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (218,0,c),
 (218,41,o),
@@ -4608,7 +4964,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,286,c),
 (66,327,o),
@@ -4638,7 +4993,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-51,0,c),
 (-51,100,o),
@@ -4655,7 +5009,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,0,c),
 (336,100,o),
@@ -4672,7 +5025,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,376,c),
 (135,476,o),
@@ -4702,7 +5054,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (32,141,o),
@@ -4719,7 +5070,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,0,c),
 (366,141,o),
@@ -4736,7 +5086,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (174,427,c),
 (175,560,o),
@@ -4766,7 +5115,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-191,-81,c),
 (-128,-18,o),
@@ -4783,7 +5131,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (191,-81,c),
 (254,-18,o),
@@ -4800,7 +5147,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,302,c),
 (57,359,o),
@@ -4830,7 +5176,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (32,141,o),
@@ -4847,7 +5192,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,0,c),
 (366,141,o),
@@ -4864,7 +5208,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (174,427,c),
 (175,560,o),
@@ -4894,7 +5237,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,103,o),
@@ -4911,7 +5253,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (337,103,o),
@@ -4928,7 +5269,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,376,c),
 (136,476,o),
@@ -4958,7 +5298,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-67,c),
 (-132,-19,o),
@@ -4975,7 +5314,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-67,c),
 (228,-19,o),
@@ -4992,7 +5330,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,277,c),
 (44,321,o),
@@ -5022,7 +5359,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,0,c),
 (21,103,o),
@@ -5039,7 +5375,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (336,0,c),
 (337,103,o),
@@ -5056,7 +5391,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,376,c),
 (136,476,o),
@@ -5079,6 +5413,7 @@ unicode = 64438;
 },
 {
 glyphname = "symbolthreedotspointingdownwardsbelowmod-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -5092,7 +5427,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-161,-136,c),
 (-138,-114,o),
@@ -5109,7 +5443,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (161,-136,c),
 (184,-114,o),
@@ -5126,7 +5459,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,-418,c),
 (23,-396,o),
@@ -5156,7 +5488,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (10,-85,c),
 (11,-35,o),
@@ -5173,7 +5504,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (254,-85,c),
 (255,-35,o),
@@ -5190,7 +5520,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-393,c),
 (66,-352,o),
@@ -5220,7 +5549,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-313,c),
 (-132,-265,o),
@@ -5237,7 +5565,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-313,c),
 (228,-265,o),
@@ -5254,7 +5581,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,-627,c),
 (44,-583,o),
@@ -5284,7 +5610,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (1,-261,c),
 (21,-153,o),
@@ -5301,7 +5626,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (337,-261,c),
 (337,-153,o),
@@ -5318,7 +5642,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,-622,c),
 (135,-524,o),
@@ -5340,7 +5663,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-86,-102,c),
 (-86,-61,o),
@@ -5357,7 +5679,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (218,-101,c),
 (218,-60,o),
@@ -5374,7 +5695,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-393,c),
 (66,-352,o),
@@ -5404,7 +5724,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-51,-271,c),
 (-51,-149,o),
@@ -5421,7 +5740,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (335,-271,c),
 (336,-149,o),
@@ -5438,7 +5756,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,-622,c),
 (135,-524,o),
@@ -5468,7 +5785,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-362,c),
 (32,-221,o),
@@ -5485,7 +5801,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,-362,c),
 (366,-221,o),
@@ -5502,7 +5817,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (174,-753,c),
 (175,-623,o),
@@ -5532,7 +5846,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-191,-414,c),
 (-128,-351,o),
@@ -5549,7 +5862,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (191,-414,c),
 (254,-351,o),
@@ -5566,7 +5878,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,-746,c),
 (57,-689,o),
@@ -5596,7 +5907,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-362,c),
 (32,-221,o),
@@ -5613,7 +5923,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (366,-362,c),
 (366,-221,o),
@@ -5630,7 +5939,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (174,-753,c),
 (175,-623,o),
@@ -5660,7 +5968,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (1,-261,c),
 (21,-153,o),
@@ -5677,7 +5984,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (337,-261,c),
 (337,-153,o),
@@ -5694,7 +6000,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,-623,c),
 (136,-525,o),
@@ -5724,7 +6029,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (1,-261,c),
 (21,-153,o),
@@ -5741,7 +6045,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (337,-261,c),
 (337,-153,o),
@@ -5758,7 +6061,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,-623,c),
 (136,-525,o),
@@ -5788,7 +6090,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-180,-313,c),
 (-132,-265,o),
@@ -5805,7 +6106,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (180,-313,c),
 (228,-265,o),
@@ -5822,7 +6122,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,-627,c),
 (44,-583,o),
@@ -5845,6 +6144,7 @@ unicode = 64441;
 },
 {
 glyphname = uniE000;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -5858,7 +6158,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-124,-123,c),
 (-108,-95,o),
@@ -5875,7 +6174,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (176,-45,c),
 (192,-18,o),
@@ -5892,7 +6190,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (80,-295,c),
 (96,-267,o),
@@ -5922,7 +6219,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-85,c),
 (11,-35,o),
@@ -5939,7 +6235,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (254,-85,c),
 (255,-35,o),
@@ -5956,7 +6251,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-313,c),
 (66,-272,o),
@@ -5986,7 +6280,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-130,-264,c),
 (-105,-220,o),
@@ -6003,7 +6296,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (160,-186,c),
 (185,-142,o),
@@ -6020,7 +6312,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (61,-383,c),
 (83,-344,o),
@@ -6050,7 +6341,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-156,c),
 (4,-96,o),
@@ -6067,7 +6357,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-156,c),
 (226,-96,o),
@@ -6084,7 +6373,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -6106,7 +6394,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-86,-102,c),
 (-86,-61,o),
@@ -6123,7 +6410,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (218,-101,c),
 (218,-60,o),
@@ -6140,7 +6426,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-313,c),
 (66,-272,o),
@@ -6170,7 +6455,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-26,-176,c),
 (-26,-106,o),
@@ -6187,7 +6471,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-176,c),
 (226,-106,o),
@@ -6204,7 +6487,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -6234,7 +6516,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (7,-212,c),
 (-1,-146,o),
@@ -6251,7 +6532,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (228,-153,c),
 (212,-89,o),
@@ -6268,7 +6548,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (166,-347,c),
 (148,-275,o),
@@ -6298,7 +6577,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-141,-288,c),
 (-115,-244,o),
@@ -6315,7 +6593,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (143,-210,c),
 (169,-166,o),
@@ -6332,7 +6609,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (49,-428,c),
 (74,-383,o),
@@ -6362,7 +6638,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (7,-212,c),
 (-1,-146,o),
@@ -6379,7 +6654,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (228,-153,c),
 (212,-89,o),
@@ -6396,7 +6670,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (166,-347,c),
 (148,-275,o),
@@ -6426,7 +6699,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-176,c),
 (4,-116,o),
@@ -6443,7 +6715,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-176,c),
 (226,-116,o),
@@ -6460,7 +6731,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-354,c),
 (100,-291,o),
@@ -6490,7 +6760,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-176,c),
 (4,-116,o),
@@ -6507,7 +6776,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-176,c),
 (226,-116,o),
@@ -6524,7 +6792,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-354,c),
 (100,-291,o),
@@ -6554,7 +6821,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-130,-264,c),
 (-105,-220,o),
@@ -6571,7 +6837,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (160,-186,c),
 (185,-142,o),
@@ -6588,7 +6853,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (61,-383,c),
 (83,-344,o),
@@ -6611,6 +6875,7 @@ unicode = 57344;
 },
 {
 glyphname = "hamza-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -6626,7 +6891,6 @@ pos = (560,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (215,12,l),
 (235,-41,l),
@@ -6679,7 +6943,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (67,334,l),
 (217,-58,l),
@@ -6715,6 +6978,7 @@ unicode = (1569,65152);
 },
 {
 glyphname = "alef-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -6730,7 +6994,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (241,1283,l),
 (241,0,l),
@@ -6763,7 +7026,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (109,1343,l),
 (109,0,l),
@@ -6778,6 +7040,7 @@ width = 685;
 },
 {
 glyphname = "alef-arab.fina.short";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -6793,7 +7056,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (642,0,l),
 (642,60,l),
@@ -6834,7 +7096,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (677,0,l),
 (677,500,l),
@@ -6857,6 +7118,7 @@ width = 676;
 },
 {
 glyphname = "alef-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -6872,7 +7134,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (241,1433,l),
 (242,0,l),
@@ -6905,7 +7166,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (109,1547,l),
 (109,0,l),
@@ -6921,6 +7181,7 @@ unicode = (1575,65165);
 },
 {
 glyphname = "alef-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -6936,7 +7197,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (642,0,l),
 (642,60,l),
@@ -6977,7 +7237,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (677,0,l),
 (677,500,l),
@@ -7001,6 +7260,7 @@ unicode = 65166;
 },
 {
 glyphname = "alefmaddaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7065,6 +7325,7 @@ unicode = (1570,65153);
 },
 {
 glyphname = "alefmaddaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7129,6 +7390,7 @@ unicode = 65154;
 },
 {
 glyphname = "alefhamzaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7193,6 +7455,7 @@ unicode = (1571,65155);
 },
 {
 glyphname = "highhamzaalef-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7257,6 +7520,7 @@ unicode = (1653,65156);
 },
 {
 glyphname = "alefhamzabelow-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7321,6 +7585,7 @@ unicode = (1573,65159);
 },
 {
 glyphname = "alefhamzabelow-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7385,6 +7650,7 @@ unicode = 65160;
 },
 {
 glyphname = arabictatweelmod;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7400,7 +7666,6 @@ pos = (450,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7435,7 +7700,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -7453,6 +7717,7 @@ unicode = (1600,57525);
 },
 {
 glyphname = "dotlessbeh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7468,7 +7733,6 @@ pos = (928,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1586,602,l),
 (1586,329,l),
@@ -7530,7 +7794,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1320,891,l),
 (1321,521,l),
@@ -7574,6 +7837,7 @@ width = 1885;
 },
 {
 glyphname = "uighurkazakhkirghizalefmaksura-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7589,7 +7853,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7632,7 +7895,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -7658,6 +7920,7 @@ unicode = 64488;
 },
 {
 glyphname = "uighurkazakhkirghizalefmaksura-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7673,7 +7936,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7725,7 +7987,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -7760,6 +8021,7 @@ unicode = 64489;
 },
 {
 glyphname = uniE002;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7775,7 +8037,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7818,7 +8079,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -7844,6 +8104,7 @@ unicode = 57346;
 },
 {
 glyphname = uniE003;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -7859,7 +8120,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7911,7 +8171,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -7946,12 +8205,12 @@ unicode = 57347;
 },
 {
 glyphname = uniE006;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -7984,7 +8243,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -8010,12 +8268,12 @@ unicode = 57350;
 },
 {
 glyphname = uniE007;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -8057,7 +8315,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -8092,6 +8349,7 @@ unicode = 57351;
 },
 {
 glyphname = "beh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8156,6 +8414,7 @@ unicode = (1576,65167);
 },
 {
 glyphname = "beh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8220,6 +8479,7 @@ unicode = 65168;
 },
 {
 glyphname = "beh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8284,6 +8544,7 @@ unicode = 65169;
 },
 {
 glyphname = "beh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8348,6 +8609,7 @@ unicode = 65170;
 },
 {
 glyphname = "beh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8412,6 +8674,7 @@ unicode = 57408;
 },
 {
 glyphname = "beh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8476,6 +8739,7 @@ unicode = 57409;
 },
 {
 glyphname = "teh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8540,6 +8804,7 @@ unicode = (1578,65173);
 },
 {
 glyphname = "teh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8604,6 +8869,7 @@ unicode = 65174;
 },
 {
 glyphname = "teh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8668,6 +8934,7 @@ unicode = 65175;
 },
 {
 glyphname = "teh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8732,6 +8999,7 @@ unicode = 65176;
 },
 {
 glyphname = "teh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8796,6 +9064,7 @@ unicode = 57410;
 },
 {
 glyphname = "teh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8860,6 +9129,7 @@ unicode = 57411;
 },
 {
 glyphname = "theh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8924,6 +9194,7 @@ unicode = (1579,65177);
 },
 {
 glyphname = "theh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -8988,6 +9259,7 @@ unicode = 65178;
 },
 {
 glyphname = "theh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9052,6 +9324,7 @@ unicode = 65179;
 },
 {
 glyphname = "theh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9116,6 +9389,7 @@ unicode = 65180;
 },
 {
 glyphname = "theh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9180,6 +9454,7 @@ unicode = 57412;
 },
 {
 glyphname = "theh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9244,6 +9519,7 @@ unicode = 57413;
 },
 {
 glyphname = "peh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9308,6 +9584,7 @@ unicode = (1662,64342);
 },
 {
 glyphname = "peh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9372,6 +9649,7 @@ unicode = 64343;
 },
 {
 glyphname = "peh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9436,6 +9714,7 @@ unicode = 64344;
 },
 {
 glyphname = "peh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9500,6 +9779,7 @@ unicode = 64345;
 },
 {
 glyphname = "peh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9564,6 +9844,7 @@ unicode = 57398;
 },
 {
 glyphname = "peh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9628,6 +9909,7 @@ unicode = 57399;
 },
 {
 glyphname = "peh-arab.init.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9692,6 +9974,7 @@ unicode = 57400;
 },
 {
 glyphname = "peh-arab.medi.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9756,6 +10039,7 @@ unicode = 57401;
 },
 {
 glyphname = "hah-arab";
+lastChange = "2026-09-04 22:30:09";
 layers = (
 {
 anchors = (
@@ -9771,7 +10055,6 @@ pos = (800,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1289,514,c),
 (460,157,l),
@@ -9831,7 +10114,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1021,639,c),
 (643,566,l),
@@ -9874,6 +10156,7 @@ unicode = (1581,65185);
 },
 {
 glyphname = "hah-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -9889,7 +10172,6 @@ pos = (800,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1119,191,l),
 (1150,33,o),
@@ -9961,7 +10243,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1057,159,l),
 (1085,40,o),
@@ -10033,7 +10314,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1021,140,l),
 (1048,43,o),
@@ -10088,6 +10368,7 @@ unicode = 65186;
 },
 {
 glyphname = "hah-arab.init";
+lastChange = "2026-09-04 22:31:08";
 layers = (
 {
 anchors = (
@@ -10103,7 +10384,6 @@ pos = (649,40);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -10111,9 +10391,10 @@ nodes = (
 (0,0,c),
 (338,0,l),
 (736,0,o),
-(1182,379,o),
-(1298,374,c),
-(1295,466,l),
+(1122,348,o),
+(1313,384,c),
+(1448.734,357.757,l),
+(1457,410,l),
 (1175,456,o),
 (854,676,o),
 (649,793,cs),
@@ -10133,7 +10414,7 @@ nodes = (
 );
 }
 );
-width = 1427;
+width = 1487;
 },
 {
 anchors = (
@@ -10157,7 +10438,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -10167,7 +10447,8 @@ nodes = (
 (942,0,o),
 (1278,388,o),
 (1329,408,c),
-(1321,805,l),
+(1412,379,l),
+(1448,752,l),
 (1273,805,o),
 (926,1010,o),
 (701,1084,c),
@@ -10187,13 +10468,14 @@ nodes = (
 );
 }
 );
-width = 1377;
+width = 1468;
 }
 );
 unicode = 65187;
 },
 {
 glyphname = "hah-arab.medi";
+lastChange = "2026-09-04 22:31:21";
 layers = (
 {
 anchors = (
@@ -10203,13 +10485,11 @@ pos = (649,833);
 },
 {
 name = "bottom-arab";
-pos = (0,0);
 }
 );
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1016,238,c),
 (1057,182,l),
@@ -10228,7 +10508,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -10236,9 +10515,10 @@ nodes = (
 (0,0,c),
 (338,0,l),
 (736,0,o),
-(1182,379,o),
-(1298,374,c),
-(1295,466,l),
+(1122,348,o),
+(1313,384,c),
+(1449,358,l),
+(1457,410,l),
 (1175,456,o),
 (854,676,o),
 (649,793,cs),
@@ -10282,15 +10562,14 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1013,242,c),
 (970,190,l),
 (1015,56,o),
 (1126,0,o),
 (1241,0,cs),
-(1440,0,l),
-(1440,500,l),
+(1490,0,l),
+(1490,500,l),
 (1201,500,l),
 (1216,500,o),
 (1229,488,o),
@@ -10301,17 +10580,17 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
 (-89,129,o),
 (0,0,c),
 (245,0,l),
-(942,0,o),
-(1228,388,o),
-(1329,408,c),
-(1321,805,l),
+(912.813,0,o),
+(1203.327,356.185,o),
+(1315.322,403.607,c),
+(1329,408,l),
+(1448,725,l),
 (1273,805,o),
 (926,1010,o),
 (701,1084,c),
@@ -10338,6 +10617,7 @@ unicode = 65188;
 },
 {
 glyphname = "jeem-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10402,6 +10682,7 @@ unicode = (1580,65181);
 },
 {
 glyphname = "jeem-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10466,6 +10747,7 @@ unicode = 65182;
 },
 {
 glyphname = "jeem-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10490,7 +10772,7 @@ pos = (579,-433);
 ref = "symboldotbelowmod-arab";
 }
 );
-width = 1427;
+width = 1487;
 },
 {
 anchors = (
@@ -10523,13 +10805,14 @@ pos = (613,-130);
 ref = "symboldotbelowmod-arab";
 }
 );
-width = 1377;
+width = 1468;
 }
 );
 unicode = 65183;
 },
 {
 glyphname = "jeem-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10594,6 +10877,7 @@ unicode = 65184;
 },
 {
 glyphname = "tcheh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10658,6 +10942,7 @@ unicode = (1670,64378);
 },
 {
 glyphname = "tcheh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10722,6 +11007,7 @@ unicode = 64379;
 },
 {
 glyphname = "tcheh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10746,7 +11032,7 @@ pos = (579,-338);
 ref = "symbolthreedotspointingdownwardsbelowmod-arab";
 }
 );
-width = 1427;
+width = 1487;
 },
 {
 anchors = (
@@ -10779,13 +11065,14 @@ pos = (566,-147);
 ref = "symbolthreedotspointingdownwardsbelowmod-arab";
 }
 );
-width = 1377;
+width = 1468;
 }
 );
 unicode = 64380;
 },
 {
 glyphname = "tcheh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10850,6 +11137,7 @@ unicode = 64381;
 },
 {
 glyphname = "khah-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10914,6 +11202,7 @@ unicode = (1582,65189);
 },
 {
 glyphname = "khah-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -10978,6 +11267,7 @@ unicode = 65190;
 },
 {
 glyphname = "khah-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11002,7 +11292,7 @@ pos = (579,1170);
 ref = "symboldotaccentmod-arab";
 }
 );
-width = 1427;
+width = 1487;
 },
 {
 anchors = (
@@ -11035,13 +11325,14 @@ pos = (556,1233);
 ref = "symboldotaccentmod-arab";
 }
 );
-width = 1377;
+width = 1468;
 }
 );
 unicode = 65191;
 },
 {
 glyphname = "khah-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11106,6 +11397,7 @@ unicode = 65192;
 },
 {
 glyphname = "dal-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11121,7 +11413,6 @@ pos = (491,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (523,-5,cs),
 (737,-7,o),
@@ -11166,7 +11457,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (515,-20,cs),
 (936,-20,o),
@@ -11211,7 +11501,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (511,-29,cs),
 (1050,-27,o),
@@ -11239,6 +11528,7 @@ unicode = (1583,65193);
 },
 {
 glyphname = "dal-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11254,7 +11544,6 @@ pos = (511,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (821,150,o),
 (677,53,o),
@@ -11308,7 +11597,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (622,459,o),
 (530,454,o),
@@ -11345,6 +11633,7 @@ unicode = 65194;
 },
 {
 glyphname = "thal-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11409,6 +11698,7 @@ unicode = (1584,65195);
 },
 {
 glyphname = "thal-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11473,6 +11763,7 @@ unicode = 65196;
 },
 {
 glyphname = "reh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11488,7 +11779,6 @@ pos = (247,-547);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (550,602,l),
 (492,602,l),
@@ -11529,7 +11819,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (848,891,l),
 (381,891,l),
@@ -11553,6 +11842,7 @@ unicode = (1585,65197);
 },
 {
 glyphname = "reh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11568,7 +11858,6 @@ pos = (247,-547);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (550,602,l),
 (492,602,l),
@@ -11619,7 +11908,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (848,891,l),
 (381,891,l),
@@ -11653,6 +11941,7 @@ unicode = 65198;
 },
 {
 glyphname = "zain-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11717,6 +12006,7 @@ unicode = (1586,65199);
 },
 {
 glyphname = "zain-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11781,6 +12071,7 @@ unicode = 65200;
 },
 {
 glyphname = "jeh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11845,6 +12136,7 @@ unicode = (1688,64394);
 },
 {
 glyphname = "jeh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11909,6 +12201,7 @@ unicode = 64395;
 },
 {
 glyphname = "seen-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -11924,7 +12217,6 @@ pos = (801,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1335,602,l),
 (1394,602,l),
@@ -12016,7 +12308,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1147,891,l),
 (1614,891,l),
@@ -12091,6 +12382,7 @@ unicode = (1587,65201);
 },
 {
 glyphname = "seen-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12106,7 +12398,6 @@ pos = (801,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1394,329,l),
 (1394,219,o),
@@ -12206,7 +12497,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1613,514,l),
 (1613,507,o),
@@ -12289,6 +12579,7 @@ unicode = 65202;
 },
 {
 glyphname = "seen-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12304,7 +12595,6 @@ pos = (1030,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -12381,7 +12671,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -12441,6 +12730,7 @@ unicode = 65203;
 },
 {
 glyphname = "seen-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12456,7 +12746,6 @@ pos = (1030,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -12542,7 +12831,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -12611,6 +12899,7 @@ unicode = 65204;
 },
 {
 glyphname = "sheen-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12675,6 +12964,7 @@ unicode = (1588,65205);
 },
 {
 glyphname = "sheen-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12739,6 +13029,7 @@ unicode = 65206;
 },
 {
 glyphname = "sheen-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12803,6 +13094,7 @@ unicode = 65207;
 },
 {
 glyphname = "sheen-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12867,6 +13159,7 @@ unicode = 65208;
 },
 {
 glyphname = "sad-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -12882,7 +13175,6 @@ pos = (801,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1394,327,l),
 (1394,222,o),
@@ -12933,7 +13225,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1703,60,l),
 (1729,140,o),
@@ -12972,7 +13263,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1613,520,l),
 (1613,510,o),
@@ -13023,7 +13313,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2053,500,l),
 (2151,623,o),
@@ -13045,6 +13334,7 @@ unicode = (1589,65209);
 },
 {
 glyphname = "sad-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13060,7 +13350,6 @@ pos = (801,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2543,153,q),
 (2594,109,o),
@@ -13121,7 +13410,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1703,60,l),
 (1729,140,o),
@@ -13160,7 +13448,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2854,501,q),
 (2880,500,o),
@@ -13221,7 +13508,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2053,500,l),
 (2151,623,o),
@@ -13243,6 +13529,7 @@ unicode = 65210;
 },
 {
 glyphname = "sad-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13258,7 +13545,6 @@ pos = (953,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (688,60,l),
 (714,140,o),
@@ -13273,7 +13559,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -13332,7 +13617,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (984,500,l),
 (1082,623,o),
@@ -13347,7 +13631,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -13389,6 +13672,7 @@ unicode = 65211;
 },
 {
 glyphname = "sad-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13404,7 +13688,6 @@ pos = (953,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (688,60,l),
 (714,140,o),
@@ -13419,7 +13702,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1586,224,o),
 (1619,315,o),
@@ -13490,7 +13772,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (984,500,l),
 (1082,623,o),
@@ -13505,7 +13786,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1786,528,o),
 (1791,550,o),
@@ -13559,6 +13839,7 @@ unicode = 65212;
 },
 {
 glyphname = "dad-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13623,6 +13904,7 @@ unicode = (1590,65213);
 },
 {
 glyphname = "dad-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13687,6 +13969,7 @@ unicode = 65214;
 },
 {
 glyphname = "dad-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13751,6 +14034,7 @@ unicode = 65215;
 },
 {
 glyphname = "dad-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13815,6 +14099,7 @@ unicode = 65216;
 },
 {
 glyphname = "tah-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13830,7 +14115,6 @@ pos = (753,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (422,1433,l),
 (421,250,l),
@@ -13854,7 +14138,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (937,60,cs),
 (418,60,l),
@@ -13893,7 +14176,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (305,1547,l),
 (305,500,l),
@@ -13917,7 +14199,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1038,500,cs),
 (773,500,l),
@@ -13939,6 +14220,7 @@ unicode = (1591,65217);
 },
 {
 glyphname = "tah-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -13954,7 +14236,6 @@ pos = (753,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (937,60,cs),
 (418,60,l),
@@ -13969,7 +14250,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1316,223,o),
 (1349,314,o),
@@ -14029,7 +14309,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1018,500,cs),
 (773,500,l),
@@ -14044,7 +14323,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1595,519,o),
 (1599,551,o),
@@ -14087,6 +14365,7 @@ unicode = 65218;
 },
 {
 glyphname = "tah-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14102,7 +14381,6 @@ pos = (703,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (680,814,o),
 (526,589,o),
@@ -14128,7 +14406,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1241,223,o),
 (1091,60,o),
@@ -14167,7 +14444,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (768,1138,o),
 (626,1103,o),
@@ -14193,7 +14469,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (946,516,o),
 (874,500,o),
@@ -14215,6 +14490,7 @@ unicode = 65219;
 },
 {
 glyphname = "tah-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14230,7 +14506,6 @@ pos = (703,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1241,223,o),
 (1091,60,o),
@@ -14245,7 +14520,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1249,39,o),
 (1367,0,o),
@@ -14307,7 +14581,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (946,516,o),
 (874,500,o),
@@ -14322,7 +14595,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1285,62,o),
 (1381,0,o),
@@ -14367,6 +14639,7 @@ unicode = 65220;
 },
 {
 glyphname = "zah-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14431,6 +14704,7 @@ unicode = (1592,65221);
 },
 {
 glyphname = "zah-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14495,6 +14769,7 @@ unicode = 65222;
 },
 {
 glyphname = "zah-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14559,6 +14834,7 @@ unicode = 65223;
 },
 {
 glyphname = "zah-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14623,6 +14899,7 @@ unicode = 65224;
 },
 {
 glyphname = "ain-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14638,7 +14915,6 @@ pos = (720,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1094,-680,l),
 (1088,-621,l),
@@ -14704,7 +14980,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1154,-635,l),
 (1130,-299,l),
@@ -14770,7 +15045,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1206,-598,l),
 (1154,-135,l),
@@ -14819,6 +15093,7 @@ unicode = (1593,65225);
 },
 {
 glyphname = "ain-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -14834,7 +15109,6 @@ pos = (720,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1122,-670,l),
 (1115,-611,l),
@@ -14873,7 +15147,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (291,725,l),
 (976,725,l),
@@ -14908,7 +15181,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1179,-635,l),
 (1151,-299,l),
@@ -14947,7 +15219,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (513,692,l),
 (894,692,l),
@@ -14982,7 +15253,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1224,-603,l),
 (1172,-140,l),
@@ -15021,7 +15291,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (659,673,l),
 (867,673,l),
@@ -15039,6 +15308,7 @@ unicode = 65226;
 },
 {
 glyphname = "ain-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15054,7 +15324,6 @@ pos = (649,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (425,111,o),
 (339,264,o),
@@ -15117,7 +15386,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (465,376,o),
 (435,443,o),
@@ -15180,7 +15448,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (494,519,o),
 (479,542,o),
@@ -15226,6 +15493,7 @@ unicode = 65227;
 },
 {
 glyphname = "ain-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15241,7 +15509,6 @@ pos = (688,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (290,707,l),
 (975,707,l),
@@ -15252,7 +15519,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -15308,7 +15574,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (455,692,l),
 (836,692,l),
@@ -15319,7 +15584,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-85,255,o),
@@ -15375,7 +15639,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (586,673,l),
 (794,673,l),
@@ -15386,7 +15649,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -15425,6 +15687,7 @@ unicode = 65228;
 },
 {
 glyphname = "ghain-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15522,6 +15785,7 @@ unicode = (1594,65229);
 },
 {
 glyphname = "ghain-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15619,6 +15883,7 @@ unicode = 65230;
 },
 {
 glyphname = "ghain-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15716,6 +15981,7 @@ unicode = 65231;
 },
 {
 glyphname = "ghain-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15813,6 +16079,7 @@ unicode = 65232;
 },
 {
 glyphname = "dotlessfeh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -15828,7 +16095,6 @@ pos = (1031,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1602,119,c),
 (1278,123,o),
@@ -15845,7 +16111,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (355,60,o),
 (231,187,o),
@@ -15904,7 +16169,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1532,364,c),
 (1361,398,o),
@@ -15921,7 +16185,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (483,340,o),
 (444,411,o),
@@ -15980,7 +16243,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1491,485,c),
 (1408,535,o),
@@ -15997,7 +16259,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (571,500,o),
 (556,526,o),
@@ -16039,6 +16300,7 @@ unicode = (1697,2235);
 },
 {
 glyphname = "dotlessfeh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16054,7 +16316,6 @@ pos = (985,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1441,795,cs),
 (1610,795,o),
@@ -16071,7 +16332,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (355,60,o),
 (231,187,o),
@@ -16136,7 +16396,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1467,733,cs),
 (1551,733,o),
@@ -16153,7 +16412,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (483,340,o),
 (444,411,o),
@@ -16218,7 +16476,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1482,698,cs),
 (1518,698,o),
@@ -16235,7 +16492,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (572,500,o),
 (557,525,o),
@@ -16282,6 +16538,7 @@ width = 2073;
 },
 {
 glyphname = "dotlessfeh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16297,7 +16554,6 @@ pos = (588,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (761,119,c),
 (437,123,o),
@@ -16314,7 +16570,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-80,54,o),
 (-80,6,o),
@@ -16363,7 +16618,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (660,365,c),
 (490,398,o),
@@ -16380,7 +16634,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-85,255,o),
 (-85,84,o),
@@ -16429,7 +16682,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (602,485,c),
 (519,535,o),
@@ -16446,7 +16698,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-89,369,o),
 (-89,129,o),
@@ -16477,6 +16728,7 @@ width = 1161;
 },
 {
 glyphname = "dotlessfeh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16492,7 +16744,6 @@ pos = (592,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (592,795,cs),
 (761,795,o),
@@ -16509,7 +16760,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -16564,7 +16814,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (588,733,cs),
 (673,733,o),
@@ -16581,7 +16830,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-86,255,o),
@@ -16636,7 +16884,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (586,697,cs),
 (623,697,o),
@@ -16653,7 +16900,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -16690,6 +16936,7 @@ width = 1177;
 },
 {
 glyphname = "feh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16754,6 +17001,7 @@ unicode = (1601,65233);
 },
 {
 glyphname = "feh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16818,6 +17066,7 @@ unicode = 65234;
 },
 {
 glyphname = "feh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16827,7 +17076,6 @@ pos = (587,1221);
 },
 {
 name = "bottom-arab";
-pos = (0,0);
 }
 );
 layerId = m004;
@@ -16882,6 +17130,7 @@ unicode = 65235;
 },
 {
 glyphname = "feh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -16891,7 +17140,6 @@ pos = (592,1174);
 },
 {
 name = "bottom-arab";
-pos = (0,0);
 }
 );
 layerId = m004;
@@ -16946,6 +17194,7 @@ unicode = 65236;
 },
 {
 glyphname = "veh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17010,6 +17259,7 @@ unicode = (1700,64362);
 },
 {
 glyphname = "veh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17074,6 +17324,7 @@ unicode = 64363;
 },
 {
 glyphname = "veh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17138,6 +17389,7 @@ unicode = 64364;
 },
 {
 glyphname = "veh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17202,6 +17454,7 @@ unicode = 64365;
 },
 {
 glyphname = "dotlessqaf-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17217,7 +17470,6 @@ pos = (782,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1414,373,l),
 (1414,507,o),
@@ -17233,7 +17485,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1412,0,q),
 (1122,0,l),
@@ -17298,7 +17549,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1307,528,l),
 (1307,578,o),
@@ -17314,7 +17564,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1249,30,q),
 (1181,30,l),
@@ -17362,6 +17611,7 @@ unicode = (1647,2236);
 },
 {
 glyphname = "dotlessqaf-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17377,7 +17627,6 @@ pos = (783,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1373,60,l),
 (1765,60,l),
@@ -17386,7 +17635,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1414,373,l),
 (1414,507,o),
@@ -17402,7 +17650,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1412,0,q),
 (1122,0,l),
@@ -17467,7 +17714,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1637,500,l),
 (1848,500,l),
@@ -17476,7 +17722,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1307,528,l),
 (1307,578,o),
@@ -17492,7 +17737,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1249,30,q),
 (1181,30,l),
@@ -17539,6 +17783,7 @@ width = 1849;
 },
 {
 glyphname = "qaf-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17603,6 +17848,7 @@ unicode = (1602,65237);
 },
 {
 glyphname = "qaf-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17667,6 +17913,7 @@ unicode = 65238;
 },
 {
 glyphname = "qaf-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17731,6 +17978,7 @@ unicode = 65239;
 },
 {
 glyphname = "qaf-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17795,6 +18043,7 @@ unicode = 65240;
 },
 {
 glyphname = "keheh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17810,7 +18059,6 @@ pos = (945,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (509,60,l),
 (330,60,o),
@@ -17862,7 +18110,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (583,340,l),
 (452,340,o),
@@ -17914,7 +18161,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (626,500,l),
 (522,500,o),
@@ -17949,6 +18195,7 @@ unicode = (1705,64398);
 },
 {
 glyphname = "keheh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -17964,7 +18211,6 @@ pos = (945,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (509,60,l),
 (330,60,o),
@@ -18026,7 +18272,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (583,340,l),
 (452,340,o),
@@ -18088,7 +18333,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (626,500,l),
 (522,500,o),
@@ -18133,6 +18377,7 @@ unicode = 64399;
 },
 {
 glyphname = "keheh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18148,7 +18393,6 @@ pos = (320,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -18194,7 +18438,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-85,255,o),
@@ -18240,7 +18483,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -18269,6 +18511,7 @@ unicode = 64400;
 },
 {
 glyphname = "keheh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18284,7 +18527,6 @@ pos = (320,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -18340,7 +18582,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-85,255,o),
@@ -18396,7 +18637,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -18435,12 +18675,12 @@ unicode = 64401;
 },
 {
 glyphname = uniE021;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1685,329,l),
 (1685,180,o),
@@ -18483,7 +18723,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1354,521,l),
 (1354,509,o),
@@ -18519,12 +18758,12 @@ unicode = 57377;
 },
 {
 glyphname = uniE022;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1685,1513,l),
 (1685,329,l),
@@ -18576,7 +18815,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1354,1499,l),
 (1354,521,l),
@@ -18621,6 +18859,7 @@ unicode = 57378;
 },
 {
 glyphname = "kaf-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18685,6 +18924,7 @@ unicode = (1603,65241);
 },
 {
 glyphname = "kaf-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18749,6 +18989,7 @@ unicode = 65242;
 },
 {
 glyphname = "kaf-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18834,6 +19075,7 @@ unicode = 65243;
 },
 {
 glyphname = "kaf-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -18919,6 +19161,7 @@ unicode = 65244;
 },
 {
 glyphname = "gaf-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19016,6 +19259,7 @@ unicode = (1711,64402);
 },
 {
 glyphname = "gaf-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19113,6 +19357,7 @@ unicode = 64403;
 },
 {
 glyphname = "gaf-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19210,6 +19455,7 @@ unicode = 64404;
 },
 {
 glyphname = "gaf-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19307,6 +19553,7 @@ unicode = 64405;
 },
 {
 glyphname = "lam-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19322,7 +19569,6 @@ pos = (714,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1315,1433,l),
 (1373,1433,l),
@@ -19378,7 +19624,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1126,1546,l),
 (1592,1546,l),
@@ -19417,6 +19662,7 @@ unicode = (1604,65245);
 },
 {
 glyphname = "lam-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19432,7 +19678,6 @@ pos = (714,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1373,313,l),
 (1378,211,o),
@@ -19498,7 +19743,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1595,529,l),
 (1592,515,o),
@@ -19547,6 +19791,7 @@ unicode = 65246;
 },
 {
 glyphname = "lam-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19562,7 +19807,6 @@ pos = (287,50);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -19605,7 +19849,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -19631,6 +19874,7 @@ unicode = 65247;
 },
 {
 glyphname = "lam-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -19646,7 +19890,6 @@ pos = (381,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -19698,7 +19941,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -19733,6 +19975,7 @@ unicode = 65248;
 },
 {
 glyphname = "meem-arab";
+lastChange = "2026-09-04 21:57:41";
 layers = (
 {
 anchors = (
@@ -19748,47 +19991,52 @@ pos = (913,27);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
-(1185,211,o),
-(1138,66,o),
-(973,66,cs),
-(780,66,o),
-(627,115,o),
-(550,148,c),
-(552,158,o),
-(592,344,o),
-(596,364,cs),
-(641,605,o),
-(739,763,o),
-(913,763,cs),
-(1087,763,o),
-(1178,582,o),
-(1181,404,cs)
+(1183.982,181.5,o),
+(1176.982,-3.5,o),
+(1011.982,-3.5,cs),
+(818.982,-3.5,o),
+(651.982,103.5,o),
+(550.982,134.5,c),
+(594.982,374.5,l),
+(633.982,584.5,o),
+(737.982,723.5,o),
+(911.982,723.5,cs),
+(1085.982,723.5,o),
+(1176.982,552.5,o),
+(1179.982,374.5,cs)
 );
 },
 {
-closed = 1;
+nodes = (
+(711.982,782.5,o),
+(572.982,605.5,o),
+(536.982,375.5,cs),
+(490.982,106.5,l),
+(678.982,32.5,o),
+(852.982,-62.5,o),
+(1011.982,-62.5,cs),
+(1206.982,-62.5,o),
+(1242.982,141.5,o),
+(1238.982,374.5,cs),
+(1234.982,607.5,o),
+(1110.982,782.5,o),
+(911.982,782.5,cs)
+);
+},
+{
 nodes = (
 (171,-10,cs),
 (171,-668,l),
 (230,-668,l),
 (230,-10,l),
-(229,225,o),
-(393,134,o),
-(705,38,cs),
-(803,8,o),
-(889,7,o),
-(973,7,cs),
-(1168,7,o),
-(1244,171,o),
-(1240,404,cs),
-(1236,637,o),
-(1112,822,o),
-(913,822,cs),
-(713,822,o),
-(584,627,o),
-(545,393,c),
+(229.257,164.605,o),
+(319.602,159.242,o),
+(494.062,105.576,cs),
+(554.407,87.014,o),
+(624.816,62.672,o),
+(705,38,c),
+(625.549,80.68,l),
 (496,169,l),
 (296,235,o),
 (171,199,o)
@@ -19819,60 +20067,66 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
-(1060.03,511,o),
-(1030.015,470.995,o),
-(997.03,470.995,cs),
-(970.03,470.995,o),
-(908.02,486.97,o),
-(878.005,502.99,c),
-(887.995,539.98,o),
-(892.99,566.98,o),
-(896.005,588.985,cs),
-(901,626.965,o),
-(939.025,657.97,o),
-(982,658.96,cs),
-(1034.02,658.96,o),
-(1058.995,613.96,o),
-(1060.03,568.96,cs)
+(1060.315,490.987,o),
+(1040.315,440.987,o),
+(1007.315,440.987,cs),
+(980.315,440.987,o),
+(904.315,457.987,o),
+(878.315,475.987,c),
+(900.315,578.987,l),
+(908.315,614.987,o),
+(939.315,637.987,o),
+(982.315,638.987,cs),
+(1034.315,638.987,o),
+(1059.315,593.987,o),
+(1060.315,548.987,cs)
 );
 },
 {
-closed = 1;
+nodes = (
+(654.315,1100.987,o),
+(466.838,848.712,o),
+(450.315,591.987,cs),
+(426.315,320.987,l),
+(557.315,199.987,o),
+(851.315,-46.013,o),
+(1007.315,-46.013,cs),
+(1317.315,-46.013,o),
+(1510.315,216.987,o),
+(1500.315,535.987,cs),
+(1490.315,854.987,o),
+(1310.315,1106.987,o),
+(982.315,1103.987,cs)
+);
+},
+{
 nodes = (
 (91,127.96,cs),
 (91,-551,l),
 (558.01,-551,l),
-(558.01,31.975,l),
-(558.01,67.975,o),
-(580.015,79,o),
-(606.025,64.96,cs),
-(633.025,50.965,o),
-(860,-16,o),
-(997,-16,cs),
-(1306.995,-16,o),
-(1510.03,236.995,o),
-(1499.995,556,cs),
-(1490.005,874.96,o),
-(1310.005,1126.96,o),
-(982,1123.99,cs),
-(653.995,1120.975,o),
-(484.03,866.995,o),
-(450.01,592,cs),
+(558.01,21.975,l),
+(558.01,68.702,o),
+(604.643,101.771,o),
+(655.875,71.558,cs),
+(736.645,23.926,o),
+(880.336,-46,o),
+(1008,-46,c),
+(738.204,492.427,l),
 (445.825,556.9,l),
 (261.865,596.995,o),
 (91,427.525,o)
 );
 }
 );
-width = 1582;
+width = 1603;
 }
 );
 unicode = (1605,65249);
 },
 {
 glyphname = "meem-arab.fina";
+lastChange = "2026-09-04 21:57:34";
 layers = (
 {
 anchors = (
@@ -19888,54 +20142,24 @@ pos = (913,17);
 layerId = m004;
 shapes = (
 {
-closed = 1;
-nodes = (
-(1185,211,o),
-(1138,66,o),
-(973,66,cs),
-(780,66,o),
-(627,115,o),
-(550,148,c),
-(552,158,o),
-(592,344,o),
-(596,364,cs),
-(641,605,o),
-(739,763,o),
-(913,763,cs),
-(1087,763,o),
-(1178,582,o),
-(1181,404,cs)
-);
-},
-{
-closed = 1;
 nodes = (
 (171,-10,cs),
 (171,-668,l),
 (230,-668,l),
 (230,-10,l),
-(229,225,o),
-(393,134,o),
-(705,38,cs),
-(803,8,o),
-(889,7,o),
-(973,7,cs),
-(1168,7,o),
-(1244,171,o),
-(1240,404,cs),
-(1236,637,o),
-(1112,822,o),
-(913,822,cs),
-(713,822,o),
-(584,627,o),
-(545,393,c),
+(229.257,164.605,o),
+(319.602,159.242,o),
+(494.062,105.576,cs),
+(554.407,87.014,o),
+(624.816,62.672,o),
+(705,38,c),
+(625.549,80.68,l),
 (496,169,l),
 (296,235,o),
 (171,199,o)
 );
 },
 {
-closed = 1;
 nodes = (
 (1500,60,l),
 (1351,60,o),
@@ -19947,6 +20171,40 @@ nodes = (
 (1500,0,cs),
 (1586,0,l),
 (1586,60,l)
+);
+},
+{
+nodes = (
+(1183.982,181.5,o),
+(1176.982,-3.5,o),
+(1011.982,-3.5,cs),
+(818.982,-3.5,o),
+(651.982,103.5,o),
+(550.982,134.5,c),
+(594.982,374.5,l),
+(633.982,584.5,o),
+(737.982,723.5,o),
+(911.982,723.5,cs),
+(1085.982,723.5,o),
+(1176.982,552.5,o),
+(1179.982,374.5,cs)
+);
+},
+{
+nodes = (
+(711.982,782.5,o),
+(572.982,605.5,o),
+(536.982,375.5,cs),
+(490.982,106.5,l),
+(678.982,32.5,o),
+(852.982,-62.5,o),
+(1011.982,-62.5,cs),
+(1206.982,-62.5,o),
+(1242.982,141.5,o),
+(1238.982,374.5,cs),
+(1234.982,607.5,o),
+(1110.982,782.5,o),
+(911.982,782.5,cs)
 );
 }
 );
@@ -19974,54 +20232,24 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
-nodes = (
-(1060.03,511,o),
-(1030.015,470.995,o),
-(997.03,470.995,cs),
-(970.03,470.995,o),
-(908.02,486.97,o),
-(878.005,502.99,c),
-(887.995,539.98,o),
-(892.99,566.98,o),
-(896.005,588.985,cs),
-(901,626.965,o),
-(939.025,657.97,o),
-(982,658.96,cs),
-(1034.02,658.96,o),
-(1058.995,613.96,o),
-(1060.03,568.96,cs)
-);
-},
-{
-closed = 1;
 nodes = (
 (91,127.96,cs),
 (91,-551,l),
 (558.01,-551,l),
-(558.01,31.975,l),
-(558.01,67.975,o),
-(580.015,79,o),
-(606.025,64.96,cs),
-(633.025,50.965,o),
-(860,-16,o),
-(997,-16,cs),
-(1306.995,-16,o),
-(1510.03,236.995,o),
-(1499.995,556,cs),
-(1490.005,874.96,o),
-(1310.005,1126.96,o),
-(982,1123.99,cs),
-(653.995,1120.975,o),
-(484.03,866.995,o),
-(450.01,592,cs),
+(558.01,21.975,l),
+(558.01,68.702,o),
+(604.643,101.771,o),
+(655.875,71.558,cs),
+(736.645,23.926,o),
+(880.336,-46,o),
+(1008,-46,c),
+(738.204,492.427,l),
 (445.825,556.9,l),
 (261.865,596.995,o),
 (91,427.525,o)
 );
 },
 {
-closed = 1;
 nodes = (
 (1527,500,l),
 (1512,500,o),
@@ -20034,6 +20262,40 @@ nodes = (
 (1604,0,l),
 (1604,500,l)
 );
+},
+{
+nodes = (
+(1060.315,490.987,o),
+(1040.315,440.987,o),
+(1007.315,440.987,cs),
+(980.315,440.987,o),
+(904.315,457.987,o),
+(878.315,475.987,c),
+(900.315,578.987,l),
+(908.315,614.987,o),
+(939.315,637.987,o),
+(982.315,638.987,cs),
+(1034.315,638.987,o),
+(1059.315,593.987,o),
+(1060.315,548.987,cs)
+);
+},
+{
+nodes = (
+(654.315,1100.987,o),
+(466.838,848.712,o),
+(450.315,591.987,cs),
+(426.315,320.987,l),
+(557.315,199.987,o),
+(851.315,-46.013,o),
+(1007.315,-46.013,cs),
+(1317.315,-46.013,o),
+(1510.315,216.987,o),
+(1500.315,535.987,cs),
+(1490.315,854.987,o),
+(1310.315,1106.987,o),
+(982.315,1103.987,cs)
+);
 }
 );
 width = 1604;
@@ -20043,6 +20305,7 @@ unicode = 65250;
 },
 {
 glyphname = "meem-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20058,32 +20321,30 @@ pos = (713,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
-(985,221,o),
-(938,56,o),
-(773,56,cs),
-(580,56,o),
-(453,143,o),
+(985,181,o),
+(978,-4,o),
+(813,-4,cs),
+(620,-4,o),
+(453,103,o),
 (368,242,c),
 (370,252,o),
-(393,354,o),
+(392.307,354.116,o),
 (396,374,cs),
-(435,624,o),
-(539,763,o),
-(713,763,cs),
-(887,763,o),
-(978,592,o),
-(981,414,cs)
+(435,584,o),
+(539,723,o),
+(713,723,cs),
+(887,723,o),
+(978,552,o),
+(981,374,cs)
 );
 },
 {
-closed = 1;
 nodes = (
-(513,822,o),
-(374,645,o),
+(513,782,o),
+(374,605,o),
 (338,375,cs),
-(328,303,o),
+(326.759,303.183,o),
 (282,60,o),
 (87,60,cs),
 (-1,60,l),
@@ -20094,15 +20355,15 @@ nodes = (
 (256,0,o),
 (324,151,o),
 (344,195,c),
-(450,58,o),
-(614,-3,o),
-(773,-3,cs),
-(968,-3,o),
-(1044,181,o),
-(1040,414,cs),
-(1036,647,o),
-(912,822,o),
-(713,822,cs)
+(450,18,o),
+(654,-63,o),
+(813,-63,cs),
+(1008,-63,o),
+(1044,141,o),
+(1040,374,cs),
+(1036,607,o),
+(912,782,o),
+(713,782,cs)
 );
 }
 );
@@ -20130,32 +20391,30 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
-(740,511,o),
-(710,471,o),
-(677,471,cs),
-(650,471,o),
-(588,487,o),
+(740,491,o),
+(720,441,o),
+(687,441,cs),
+(660,441,o),
+(586,470,o),
 (558,503,c),
 (568,540,o),
-(573,567,o),
-(576,589,cs),
-(581,627,o),
-(619,658,o),
-(662,659,cs),
-(714,659,o),
-(739,614,o),
-(740,569,cs)
+(575.183,557.325,o),
+(580,579,cs),
+(588,615,o),
+(619,638,o),
+(662,639,cs),
+(714,639,o),
+(739,594,o),
+(740,549,cs)
 );
 },
 {
-closed = 1;
 nodes = (
-(334,1121,o),
-(164,867,o),
+(334,1101,o),
+(164,847,o),
 (130,592,cs),
-(125,550,o),
+(124.41,550.074,o),
 (118,500,o),
 (81,500,cs),
 (1,500,l),
@@ -20167,14 +20426,14 @@ nodes = (
 (302,63,o),
 (340,111,c),
 (377,71,o),
-(521,-16,o),
-(677,-16,cs),
-(987,-16,o),
-(1190,237,o),
-(1180,556,cs),
-(1170,875,o),
-(990,1127,o),
-(662,1124,cs)
+(531,-46,o),
+(687,-46,cs),
+(997,-46,o),
+(1190,217,o),
+(1180,536,cs),
+(1170,855,o),
+(990,1107,o),
+(662,1104,cs)
 );
 }
 );
@@ -20185,6 +20444,7 @@ unicode = 65251;
 },
 {
 glyphname = "meem-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20200,12 +20460,11 @@ pos = (713,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1300,60,l),
 (1151,60,o),
 (1029,182,o),
-(1040,414,c),
+(1040,374,c),
 (1001,229,l),
 (1046,82,o),
 (1166,0,o),
@@ -20215,32 +20474,30 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
-(985,221,o),
-(938,56,o),
-(773,56,cs),
-(580,56,o),
-(453,143,o),
+(985,181,o),
+(978,-4,o),
+(813,-4,cs),
+(620,-4,o),
+(453,103,o),
 (368,242,c),
 (370,252,o),
-(393,354,o),
+(392.307,354.116,o),
 (396,374,cs),
-(435,624,o),
-(539,763,o),
-(713,763,cs),
-(887,763,o),
-(978,592,o),
-(981,414,cs)
+(435,584,o),
+(539,723,o),
+(713,723,cs),
+(887,723,o),
+(978,552,o),
+(981,374,cs)
 );
 },
 {
-closed = 1;
 nodes = (
-(513,822,o),
-(374,645,o),
+(513,782,o),
+(374,605,o),
 (338,375,cs),
-(328,303,o),
+(326.759,303.183,o),
 (282,60,o),
 (87,60,cs),
 (-1,60,l),
@@ -20251,15 +20508,15 @@ nodes = (
 (256,0,o),
 (324,151,o),
 (344,195,c),
-(450,58,o),
-(614,-3,o),
-(773,-3,cs),
-(968,-3,o),
-(1044,181,o),
-(1040,414,cs),
-(1036,647,o),
-(912,822,o),
-(713,822,cs)
+(450,18,o),
+(654,-63,o),
+(813,-63,cs),
+(1008,-63,o),
+(1044,141,o),
+(1040,374,cs),
+(1036,607,o),
+(912,782,o),
+(713,782,cs)
 );
 }
 );
@@ -20287,12 +20544,11 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1207,500,l),
 (1192,500,o),
 (1183,504,o),
-(1180,556,c),
+(1180,536,c),
 (941,78,l),
 (1059,23,o),
 (1110,0,o),
@@ -20302,32 +20558,30 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
-(740,511,o),
-(710,471,o),
-(677,471,cs),
-(650,471,o),
-(588,487,o),
+(740,491,o),
+(720,441,o),
+(687,441,cs),
+(660,441,o),
+(586,470,o),
 (558,503,c),
 (568,540,o),
-(573,567,o),
-(576,589,cs),
-(581,627,o),
-(619,658,o),
-(662,659,cs),
-(714,659,o),
-(739,614,o),
-(740,569,cs)
+(575.183,557.325,o),
+(580,579,cs),
+(588,615,o),
+(619,638,o),
+(662,639,cs),
+(714,639,o),
+(739,594,o),
+(740,549,cs)
 );
 },
 {
-closed = 1;
 nodes = (
-(334,1121,o),
-(164,867,o),
+(334,1101,o),
+(164,847,o),
 (130,592,cs),
-(125,550,o),
+(124.41,550.074,o),
 (118,500,o),
 (81,500,cs),
 (1,500,l),
@@ -20339,14 +20593,14 @@ nodes = (
 (302,63,o),
 (340,111,c),
 (377,71,o),
-(521,-16,o),
-(677,-16,cs),
-(987,-16,o),
-(1190,237,o),
-(1180,556,cs),
-(1170,875,o),
-(990,1127,o),
-(662,1124,cs)
+(531,-46,o),
+(687,-46,cs),
+(997,-46,o),
+(1190,217,o),
+(1180,536,cs),
+(1170,855,o),
+(990,1107,o),
+(662,1104,cs)
 );
 }
 );
@@ -20357,6 +20611,7 @@ unicode = 65252;
 },
 {
 glyphname = "noonghunna-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20372,7 +20627,6 @@ pos = (764,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1333,602,l),
 (1394,602,l),
@@ -20428,7 +20682,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1147,891,l),
 (1613,891,l),
@@ -20467,6 +20720,7 @@ unicode = (1722,2237,64414);
 },
 {
 glyphname = "noonghunna-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20482,7 +20736,6 @@ pos = (764,-551);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1393,308,l),
 (1400,209,o),
@@ -20548,7 +20801,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1612,532,l),
 (1612,516,o),
@@ -20597,6 +20849,7 @@ unicode = 64415;
 },
 {
 glyphname = "noon-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20661,6 +20914,7 @@ unicode = (1606,65253);
 },
 {
 glyphname = "noon-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20725,6 +20979,7 @@ unicode = 65254;
 },
 {
 glyphname = "noon-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20789,6 +21044,7 @@ unicode = 65255;
 },
 {
 glyphname = "noon-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20853,6 +21109,7 @@ unicode = 65256;
 },
 {
 glyphname = "waw-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20868,7 +21125,6 @@ pos = (524,-591);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (813,-264,o),
 (614,-465,o),
@@ -20893,7 +21149,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (816,60,l),
 (524,60,l),
@@ -20933,7 +21188,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (619,-49,o),
 (573,-50,o),
@@ -20958,7 +21212,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (668,459,l),
 (591,459,l),
@@ -20981,6 +21234,7 @@ unicode = (1608,65261);
 },
 {
 glyphname = "waw-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -20996,7 +21250,6 @@ pos = (524,-591);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (813,-264,o),
 (614,-465,o),
@@ -21024,7 +21277,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (816,60,l),
 (524,60,l),
@@ -21064,7 +21316,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (619,-49,o),
 (573,-50,o),
@@ -21092,7 +21343,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (668,459,l),
 (591,459,l),
@@ -21115,6 +21365,7 @@ unicode = 65262;
 },
 {
 glyphname = "heh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21130,7 +21381,6 @@ pos = (513,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (523,814,c),
 (705,627,o),
@@ -21147,7 +21397,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (482,855,l),
 (428,809,o),
@@ -21190,7 +21439,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (585,622,c),
 (628,587,o),
@@ -21207,7 +21455,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (285,902,l),
 (177,815,o),
@@ -21233,6 +21480,7 @@ unicode = (1607,1749,65257);
 },
 {
 glyphname = "heh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21248,7 +21496,6 @@ pos = (555,76);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (874,213,c),
 (911,88,o),
@@ -21271,7 +21518,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (779,814,c),
 (859,271,l),
@@ -21307,7 +21553,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (805,179,c),
 (902,34,o),
@@ -21330,7 +21575,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (638,711,c),
 (662,539,l),
@@ -21349,6 +21593,7 @@ unicode = 65258;
 },
 {
 glyphname = "heh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21364,7 +21609,6 @@ pos = (682,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (582,785,cs),
 (751,785,o),
@@ -21381,7 +21625,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (650,0,cs),
 (1151,0,l),
@@ -21444,7 +21687,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (588,733,cs),
 (673,733,o),
@@ -21461,7 +21703,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (907,0,cs),
 (1252,0,l),
@@ -21524,7 +21765,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (592,703,cs),
 (628,703,o),
@@ -21541,7 +21781,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1054,0,cs),
 (1169,0,l),
@@ -21587,6 +21826,7 @@ unicode = 65259;
 },
 {
 glyphname = "heh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21602,7 +21842,6 @@ pos = (572,-535);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (285,59,l),
 (285,394,l),
@@ -21618,7 +21857,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -21682,7 +21920,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (524,501,l),
 (524,529,l),
@@ -21698,7 +21935,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -21745,6 +21981,7 @@ unicode = 65260;
 },
 {
 glyphname = "hehgoal-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21801,6 +22038,7 @@ unicode = (1729,64422);
 },
 {
 glyphname = "hehgoal-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21816,7 +22054,6 @@ pos = (595,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (239,-3,l),
 (274,279,l),
@@ -21868,7 +22105,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (532,-26,l),
 (589,422,l),
@@ -21903,6 +22139,7 @@ unicode = 64423;
 },
 {
 glyphname = "hehgoal-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -21918,7 +22155,6 @@ pos = (618,-596);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -21973,7 +22209,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -22011,6 +22246,7 @@ unicode = 64425;
 },
 {
 glyphname = "hehgoal-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22075,6 +22311,7 @@ unicode = 64424;
 },
 {
 glyphname = "hehyehabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22139,6 +22376,7 @@ unicode = (1728,64420);
 },
 {
 glyphname = "hehyehabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22203,6 +22441,7 @@ unicode = 64421;
 },
 {
 glyphname = "hehgoalhamzaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22267,6 +22506,7 @@ unicode = 1730;
 },
 {
 glyphname = "hehgoalhamzaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22331,6 +22571,7 @@ unicode = 57392;
 },
 {
 glyphname = "hehgoal_arabichamzacomb-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22395,6 +22636,7 @@ unicode = 57393;
 },
 {
 glyphname = "tehmarbuta-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22459,6 +22701,7 @@ unicode = (1577,65171);
 },
 {
 glyphname = "tehmarbuta-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22523,6 +22766,7 @@ unicode = 65172;
 },
 {
 glyphname = "tehmarbutagoal-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22587,6 +22831,7 @@ unicode = 1731;
 },
 {
 glyphname = "tehmarbutagoal-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22650,6 +22895,7 @@ width = 1187;
 },
 {
 glyphname = "hehdoachashmee-arab";
+lastChange = "2026-09-04 12:05:14";
 layers = (
 {
 anchors = (
@@ -22665,7 +22911,6 @@ pos = (592,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (493,785,cs),
 (662,785,o),
@@ -22682,7 +22927,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1062,0,l),
 (1276,0,o),
@@ -22734,7 +22978,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (571,733,cs),
 (655,733,o),
@@ -22751,7 +22994,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1234,0,l),
 (1535,0,o),
@@ -22803,7 +23045,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (616,703,cs),
 (652,703,o),
@@ -22820,7 +23061,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1332,0,l),
 (1683,0,o),
@@ -22855,6 +23095,7 @@ unicode = (1726,64426);
 },
 {
 glyphname = "hehdoachashmee-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22938,6 +23179,7 @@ unicode = 64428;
 },
 {
 glyphname = "hehdoachashmee-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -22953,7 +23195,6 @@ pos = (592,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (493,785,cs),
 (662,785,o),
@@ -22970,7 +23211,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1550,0,l),
 (1550,60,l),
@@ -23024,7 +23264,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (571,733,cs),
 (655,733,o),
@@ -23041,7 +23280,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1736,0,l),
 (1736,340,l),
@@ -23095,7 +23333,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (616,703,cs),
 (652,703,o),
@@ -23112,7 +23349,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1842,0,l),
 (1842,500,l),
@@ -23149,6 +23385,7 @@ unicode = 64427;
 },
 {
 glyphname = "hehdoachashmee-arab.medi";
+lastChange = "2026-09-04 12:06:50";
 layers = (
 {
 anchors = (
@@ -23164,7 +23401,6 @@ pos = (682,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (582,785,cs),
 (751,785,o),
@@ -23181,7 +23417,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1639,0,l),
 (1639,60,l),
@@ -23246,7 +23481,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (588,733,cs),
 (672,733,o),
@@ -23263,7 +23497,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1754,0,l),
 (1754,340,l),
@@ -23328,7 +23561,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (592,703,cs),
 (628,703,o),
@@ -23345,7 +23577,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1820,0,l),
 (1820,500,l),
@@ -23393,6 +23624,7 @@ unicode = 64429;
 },
 {
 glyphname = "alefmaksura-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23408,7 +23640,6 @@ pos = (804,-579);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (654,-493,qs),
 (877,-481,l),
@@ -23479,7 +23710,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (741,-71,qs),
 (935,-69,l),
@@ -23533,6 +23763,7 @@ unicode = (1609,1740,64508,65263);
 },
 {
 glyphname = "farsiyeh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23548,7 +23779,6 @@ pos = (816,-579);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (708,-551,l),
 (489,-561,o),
@@ -23610,7 +23840,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (774,-548,l),
 (560,-558,o),
@@ -23672,7 +23901,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (832,-551,l),
 (620,-569,o),
@@ -23717,6 +23945,7 @@ unicode = (64509,65264);
 },
 {
 glyphname = "yeh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23781,6 +24010,7 @@ unicode = (1610,65265);
 },
 {
 glyphname = "yeh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23845,6 +24075,7 @@ unicode = 65266;
 },
 {
 glyphname = "farsiyeh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23909,6 +24140,7 @@ unicode = (64510,65267);
 },
 {
 glyphname = "farsiyeh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -23973,6 +24205,7 @@ unicode = (64511,65268);
 },
 {
 glyphname = "farsiyeh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24037,6 +24270,7 @@ unicode = 57394;
 },
 {
 glyphname = "farsiyeh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24101,6 +24335,7 @@ unicode = 57395;
 },
 {
 glyphname = "farsiyeh-arab.init.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24165,6 +24400,7 @@ unicode = 57396;
 },
 {
 glyphname = "farsiyeh-arab.medi.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24229,6 +24465,7 @@ unicode = 57397;
 },
 {
 glyphname = "yehhamzaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24293,6 +24530,7 @@ unicode = (1574,65161);
 },
 {
 glyphname = "yehhamzaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24357,6 +24595,7 @@ unicode = 65162;
 },
 {
 glyphname = "yehhamzaabove-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24421,6 +24660,7 @@ unicode = 65163;
 },
 {
 glyphname = "yehhamzaabove-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24485,6 +24725,7 @@ unicode = 65164;
 },
 {
 glyphname = "yehbarree-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24500,7 +24741,6 @@ pos = (658,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1422,0,l),
 (1422,59,l),
@@ -24547,7 +24787,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1579,0,l),
 (1579,467,l),
@@ -24577,6 +24816,7 @@ unicode = (1746,64430);
 },
 {
 glyphname = "yehbarree-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24592,7 +24832,6 @@ pos = (665,-516);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1012,-536,l),
 (1012,-478,l),
@@ -24639,7 +24878,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1074,-476,l),
 (1074,-80,l),
@@ -24669,6 +24907,7 @@ unicode = 64431;
 },
 {
 glyphname = "yehbarreehamzaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24733,6 +24972,7 @@ unicode = (1747,64432);
 },
 {
 glyphname = "yehbarreehamzaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24797,6 +25037,7 @@ unicode = 64433;
 },
 {
 glyphname = "yehbarree-arab.2.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24812,7 +25053,6 @@ pos = (665,-516);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1112,-536,l),
 (1112,-478,l),
@@ -24859,7 +25099,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1284,-477,l),
 (1284,-80,l),
@@ -24888,6 +25127,7 @@ width = 1090;
 },
 {
 glyphname = "yehbarreehamzaabove-arab.2.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24951,6 +25191,7 @@ width = 1090;
 },
 {
 glyphname = "alef_lam-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -24974,7 +25215,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (231,60,l),
 (231,0,l),
@@ -25027,7 +25267,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (109,500,l),
 (109,0,l),
@@ -25054,6 +25293,7 @@ width = 1421;
 },
 {
 glyphname = "alef_lam-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25077,7 +25317,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (407,1290,l),
 (348,1287,l),
@@ -25139,7 +25378,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (602,1360,l),
 (152,1336,l),
@@ -25175,6 +25413,7 @@ width = 1409;
 },
 {
 glyphname = "lamalef-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25198,7 +25437,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (404,1383,l),
 (346,1379,l),
@@ -25251,7 +25489,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (593,1529,l),
 (142,1505,l),
@@ -25279,6 +25516,7 @@ unicode = 65275;
 },
 {
 glyphname = "lamalef-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25302,7 +25540,6 @@ pos = (270,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (404,1383,l),
 (346,1379,l),
@@ -25364,7 +25601,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (593,1529,l),
 (142,1505,l),
@@ -25401,6 +25637,7 @@ unicode = 65276;
 },
 {
 glyphname = "lamalefmaddaabove-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25481,6 +25718,7 @@ unicode = 65269;
 },
 {
 glyphname = "lamalefmaddaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25561,6 +25799,7 @@ unicode = 65270;
 },
 {
 glyphname = "lamalefhamzaabove-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25641,6 +25880,7 @@ unicode = 65271;
 },
 {
 glyphname = "lamalefhamzaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25721,6 +25961,7 @@ unicode = 65272;
 },
 {
 glyphname = "lamalefhamzabelow-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25801,6 +26042,7 @@ unicode = 65273;
 },
 {
 glyphname = "lamalefhamzabelow-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25881,6 +26123,7 @@ unicode = 65274;
 },
 {
 glyphname = "lam_lam_heh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -25996,6 +26239,7 @@ width = 2700;
 },
 {
 glyphname = "allah-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -26038,12 +26282,12 @@ unicode = 65010;
 },
 {
 glyphname = "extendedarabicindiczero-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (157,465,cs),
 (157,276,o),
@@ -26060,7 +26304,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (216,465,cs),
 (216,619,o),
@@ -26091,7 +26334,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (100,531,cs),
 (100,280,o),
@@ -26108,7 +26350,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (415,531,cs),
 (415,604,o),
@@ -26139,7 +26380,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (67,568,cs),
 (67,282,o),
@@ -26156,7 +26396,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (504,568,cs),
 (504,609,o),
@@ -26180,12 +26419,12 @@ unicode = 1776;
 },
 {
 glyphname = "extendedarabicindicone-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (300,0,l),
 (300,681,l),
@@ -26216,7 +26455,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (645,0,l),
 (645,807,l),
@@ -26240,12 +26478,12 @@ unicode = 1777;
 },
 {
 glyphname = "extendedarabicindictwo-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (289,927,c),
 (279,1055,o),
@@ -26298,7 +26536,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (625,1151,c),
 (616,1221,o),
@@ -26344,12 +26581,12 @@ unicode = 1778;
 },
 {
 glyphname = "extendedarabicindicthree-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1274,1046,cs),
 (1278,1162,o),
@@ -26424,7 +26661,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1774,1089,cs),
 (1780,1226,o),
@@ -26492,12 +26728,12 @@ unicode = 1779;
 },
 {
 glyphname = "extendedarabicindicfour-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (288,934,c),
 (279,1059,o),
@@ -26563,7 +26799,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (490,1171,c),
 (481,1226,o),
@@ -26629,7 +26864,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (596,1295,cs),
 (593,1315,o),
@@ -26688,12 +26922,12 @@ unicode = 1780;
 },
 {
 glyphname = "extendedarabicindicfive-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (621,1304,c),
 (583,1256,l),
@@ -26720,7 +26954,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (940,60,cs),
 (847,60,o),
@@ -26763,7 +26996,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (660,1557,c),
 (446,1304,l),
@@ -26790,7 +27022,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (973,323,cs),
 (928,323,o),
@@ -26833,7 +27064,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (703,1652,c),
 (388,1282,l),
@@ -26860,7 +27090,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1005,474,cs),
 (985,474,o),
@@ -26896,12 +27125,12 @@ unicode = 1781;
 },
 {
 glyphname = "extendedarabicindicsix-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (799,732,o),
 (662,696,o),
@@ -26953,7 +27182,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (780,960,o),
 (659,942,o),
@@ -27005,7 +27233,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (803,1041,o),
 (643,1029,o),
@@ -27050,12 +27277,12 @@ unicode = 1782;
 },
 {
 glyphname = "extendedarabicindicseven-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1127,1311,c),
 (1074,1340,l),
@@ -27089,7 +27316,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1295,1421,c),
 (894,1588,l),
@@ -27116,12 +27342,12 @@ unicode = 1783;
 },
 {
 glyphname = "extendedarabicindiceight-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1127,22,l),
 (918,378,o),
@@ -27155,7 +27381,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1295,145,l),
 (975,899,o),
@@ -27182,12 +27407,12 @@ unicode = 1784;
 },
 {
 glyphname = "extendedarabicindicnine-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (827,784,l),
 (728,713,o),
@@ -27205,7 +27430,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (827,711,c),
 (827,0,l),
@@ -27239,7 +27463,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (666,1037,l),
 (650,1032,o),
@@ -27257,7 +27480,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (621,567,c),
 (621,0,l),
@@ -27284,12 +27506,12 @@ unicode = 1785;
 },
 {
 glyphname = "arabicindiczero-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (145,433,l),
 (279,298,l),
@@ -27312,7 +27534,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (71,488,l),
 (334,225,l),
@@ -27335,7 +27556,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (28,498,l),
 (365,161,l),
@@ -27351,6 +27571,7 @@ unicode = 1632;
 },
 {
 glyphname = "arabicindicone-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27387,6 +27608,7 @@ unicode = 1633;
 },
 {
 glyphname = "arabicindictwo-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27423,6 +27645,7 @@ unicode = 1634;
 },
 {
 glyphname = "arabicindicthree-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27459,12 +27682,12 @@ unicode = 1635;
 },
 {
 glyphname = "arabicindicfour-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (446,737,l),
 (282,703,o),
@@ -27521,7 +27744,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (336,774,l),
 (203,698,o),
@@ -27578,7 +27800,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (216,811,l),
 (143,728,o),
@@ -27628,12 +27849,12 @@ unicode = 1636;
 },
 {
 glyphname = "arabicindicfive-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (716,-5,l),
 (1028,-5,o),
@@ -27651,7 +27872,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (681,1239,cs),
 (979,1239,o),
@@ -27683,7 +27903,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (732,-11,l),
 (940,-11,o),
@@ -27701,7 +27920,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (701,1074,cs),
 (882,1074,o),
@@ -27733,7 +27951,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (741,-14,l),
 (889,-14,o),
@@ -27751,7 +27968,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (712,979,cs),
 (826,979,o),
@@ -27776,12 +27992,12 @@ unicode = 1637;
 },
 {
 glyphname = "arabicindicsix-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (972,-3,c),
 (1022,29,l),
@@ -27815,7 +28031,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (889,-42,c),
 (1161,124,l),
@@ -27849,7 +28064,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (841,-65,c),
 (1240,178,l),
@@ -27876,6 +28090,7 @@ unicode = 1638;
 },
 {
 glyphname = "arabicindicseven-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27912,6 +28127,7 @@ unicode = 1639;
 },
 {
 glyphname = "arabicindiceight-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27948,6 +28164,7 @@ unicode = 1640;
 },
 {
 glyphname = "arabicindicnine-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -27984,12 +28201,12 @@ unicode = 1641;
 },
 {
 glyphname = uniE127;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-352,1323,l),
 (321,1586,l),
@@ -28011,7 +28228,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-349,1392,l),
 (399,1678,l),
@@ -28033,7 +28249,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-347,1431,l),
 (443,1730,l),
@@ -28048,6 +28263,7 @@ unicode = 57639;
 },
 {
 glyphname = arabichamzacomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28067,7 +28283,6 @@ pos = (0,2219);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,1709,l),
 (212,1878,l),
@@ -28123,7 +28338,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,1800,l),
 (219,1975,l),
@@ -28179,7 +28393,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,1852,l),
 (223,2031,l),
@@ -28214,6 +28427,7 @@ unicode = 1620;
 },
 {
 glyphname = arabichamzabelowcomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28233,7 +28447,6 @@ pos = (0,-1005);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,-1005,l),
 (212,-836,l),
@@ -28289,7 +28502,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,-1111,l),
 (219,-936,l),
@@ -28345,7 +28557,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,-1171,l),
 (223,-993,l),
@@ -28380,6 +28591,7 @@ unicode = 1621;
 },
 {
 glyphname = arabicfathacomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28399,7 +28611,6 @@ pos = (0,1930);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,1709,l),
 (212,1878,l),
@@ -28435,7 +28646,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,1800,l),
 (219,1975,l),
@@ -28471,7 +28681,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,1852,l),
 (223,2031,l),
@@ -28486,6 +28695,7 @@ unicode = (1614,65142);
 },
 {
 glyphname = arabickasracomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28505,7 +28715,6 @@ pos = (0,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,-721,l),
 (212,-552,l),
@@ -28541,7 +28750,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,-836,l),
 (219,-661,l),
@@ -28577,7 +28785,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,-902,l),
 (223,-724,l),
@@ -28592,6 +28799,7 @@ unicode = (1616,65146);
 },
 {
 glyphname = arabicdammacomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28611,7 +28819,6 @@ pos = (0,2257);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,1725,l),
 (140,1864,l),
@@ -28629,7 +28836,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (65,2208,cs),
 (129,2208,o),
@@ -28672,7 +28878,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,1800,l),
 (154,1949,l),
@@ -28690,7 +28895,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,2257,cs),
 (102,2257,o),
@@ -28733,7 +28937,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,1843,l),
 (162,1997,l),
@@ -28751,7 +28954,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (67,2285,cs),
 (86,2285,o),
@@ -28773,6 +28975,7 @@ unicode = (1615,65144);
 },
 {
 glyphname = arabicdammatancomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -28792,7 +28995,6 @@ pos = (0,2277);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-213,1709,l),
 (238,1885,l),
@@ -28821,7 +29023,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (162,2228,cs),
 (226,2229,o),
@@ -28864,7 +29065,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-164,1800,l),
 (235,1955,l),
@@ -28893,7 +29093,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (116,2258,c),
 (164,2276,o),
@@ -28936,7 +29135,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-136,1852,l),
 (234,1995,l),
@@ -28965,7 +29163,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (137,2285,cs),
 (156,2285,o),
@@ -28987,6 +29184,7 @@ unicode = (1612,65138);
 },
 {
 glyphname = arabicshaddacomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29006,7 +29204,6 @@ pos = (0,2025);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (32,1754,o),
 (74,1729,o),
@@ -29071,7 +29268,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (44,1858,o),
 (83,1845,o),
@@ -29136,7 +29332,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (48,1921,o),
 (85,1911,o),
@@ -29180,6 +29375,7 @@ unicode = (1617,65148);
 },
 {
 glyphname = arabicalefcomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29199,7 +29395,6 @@ pos = (0,2064);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-24,2064,l),
 (-24,1709,l),
@@ -29235,7 +29430,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-75,2224,l),
 (-75,1825,l),
@@ -29271,7 +29465,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-104,2315,l),
 (-104,1891,l),
@@ -29286,6 +29479,7 @@ unicode = 1648;
 },
 {
 glyphname = "alefcomb-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29377,6 +29571,7 @@ unicode = (1622,2221);
 },
 {
 glyphname = arabicsukuncomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29396,7 +29591,6 @@ pos = (0,2175);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1709,cs),
 (129,1709,o),
@@ -29413,7 +29607,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2126,cs),
 (102,2126,o),
@@ -29457,7 +29650,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1825,cs),
 (147,1825,o),
@@ -29474,7 +29666,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2204,cs),
 (63,2204,o),
@@ -29518,7 +29709,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1891,cs),
 (157,1891,o),
@@ -29535,7 +29725,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2248,cs),
 (40,2248,o),
@@ -29558,6 +29747,7 @@ unicode = (1618,65150);
 },
 {
 glyphname = arabicfathatancomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29658,6 +29848,7 @@ unicode = (1611,65136);
 },
 {
 glyphname = arabickasratancomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29761,6 +29952,7 @@ unicode = (1613,65140);
 },
 {
 glyphname = arabicmaddahcomb;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -29780,7 +29972,6 @@ pos = (0,1550);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (190,1825,o),
 (268,1871,o),
@@ -29832,7 +30023,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (190,1825,o),
 (268,1871,o),
@@ -29884,7 +30074,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (190,1825,o),
 (268,1871,o),
@@ -29915,12 +30104,12 @@ unicode = 1619;
 },
 {
 glyphname = uniE054;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-183,1,l),
 (80,0,o),
@@ -29963,7 +30152,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-213,1,l),
 (180,-10,o),
@@ -30006,7 +30194,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-218,0,l),
 (226,-15,o),
@@ -30042,6 +30229,7 @@ unicode = 57428;
 },
 {
 glyphname = "farsiyeh-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -30057,7 +30245,6 @@ pos = (791,-579);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (708,-551,l),
 (489,-561,o),
@@ -30119,7 +30306,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (774,-548,l),
 (560,-558,o),
@@ -30181,7 +30367,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (832,-551,l),
 (620,-569,o),
@@ -30226,6 +30411,7 @@ unicode = 57430;
 },
 {
 glyphname = "yeh-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -30323,6 +30509,7 @@ unicode = 57431;
 },
 {
 glyphname = "yehhamzaabove-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -30420,12 +30607,12 @@ unicode = 57432;
 },
 {
 glyphname = uniE069;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -30467,7 +30654,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-86,255,o),
@@ -30509,7 +30695,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -30544,12 +30729,12 @@ unicode = 57449;
 },
 {
 glyphname = uniE094;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (97,92,cs),
 (97,160,o),
@@ -30587,7 +30772,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (240,187,cs),
 (240,300,o),
@@ -30618,12 +30802,12 @@ unicode = 57492;
 },
 {
 glyphname = ornateparenleft;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (469,853,cs),
 (579,853,o),
@@ -30640,7 +30824,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (424,404,c),
 (450,187,o),
@@ -30689,7 +30872,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (512,804,cs),
 (554,804,o),
@@ -30706,7 +30888,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (343,314,c),
 (395,193,o),
@@ -30748,12 +30929,12 @@ unicode = 64830;
 },
 {
 glyphname = ornateparenright;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (469,853,cs),
 (579,853,o),
@@ -30770,7 +30951,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (514,404,c),
 (632,425,o),
@@ -30819,7 +30999,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (512,804,cs),
 (554,804,o),
@@ -30836,7 +31015,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (680,314,c),
 (842,383,o),
@@ -30878,6 +31056,7 @@ unicode = 64831;
 },
 {
 glyphname = "wawhamzaabove-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -30942,6 +31121,7 @@ unicode = (1572,65157);
 },
 {
 glyphname = "wawhamzaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31037,6 +31217,7 @@ unicode = 65158;
 },
 {
 glyphname = "rreh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31101,6 +31282,7 @@ unicode = (1681,64396);
 },
 {
 glyphname = "rreh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31198,6 +31380,7 @@ unicode = 64397;
 },
 {
 glyphname = "tteh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31262,6 +31445,7 @@ unicode = (1657,64358);
 },
 {
 glyphname = "tteh-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31326,6 +31510,7 @@ unicode = 64359;
 },
 {
 glyphname = "tteh-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31390,6 +31575,7 @@ unicode = (64360,64418);
 },
 {
 glyphname = "tteh-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31454,6 +31640,7 @@ unicode = (64361,64419);
 },
 {
 glyphname = "alefwasla-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31518,6 +31705,7 @@ unicode = (1649,64336);
 },
 {
 glyphname = "alefwasla-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31582,6 +31770,7 @@ unicode = 64337;
 },
 {
 glyphname = "aleffathatan-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31646,6 +31835,7 @@ unicode = 64829;
 },
 {
 glyphname = "aleffathatan-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31710,6 +31900,7 @@ unicode = 64828;
 },
 {
 glyphname = "rehsmallvbelow-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31774,6 +31965,7 @@ unicode = 1685;
 },
 {
 glyphname = "rehsmallvbelow-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31838,6 +32030,7 @@ unicode = 57380;
 },
 {
 glyphname = "tteh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31902,6 +32095,7 @@ unicode = 57381;
 },
 {
 glyphname = "tteh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -31966,6 +32160,7 @@ unicode = 57382;
 },
 {
 glyphname = "yehsmallv-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32030,6 +32225,7 @@ unicode = 1742;
 },
 {
 glyphname = "vowelsignsmallvcomb-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32049,7 +32245,6 @@ pos = (0,1200);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (18,1508,l),
 (241,1762,l),
@@ -32088,7 +32283,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (80,1682,l),
 (375,1988,l),
@@ -32106,6 +32300,7 @@ unicode = 1626;
 },
 {
 glyphname = "vowelsigninvertedsmallvcomb-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32125,7 +32320,6 @@ pos = (0,1200);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (18,1796,l),
 (-18,1796,l),
@@ -32164,7 +32358,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (80,2158,l),
 (-80,2158,l),
@@ -32182,12 +32375,12 @@ unicode = 1627;
 },
 {
 glyphname = uE055;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-125,1356,l),
 (-101,1422,o),
@@ -32202,7 +32395,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-172,1369,c),
 (-230,1398,o),
@@ -32239,7 +32431,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-23,1573,l),
 (7,1641,o),
@@ -32254,7 +32445,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-179,1640,c),
 (-190,1659,o),
@@ -32291,7 +32481,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (35,1698,l),
 (58,1747,o),
@@ -32306,7 +32495,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-133,1781,c),
 (-139,1782,o),
@@ -32336,12 +32524,12 @@ unicode = 57429;
 },
 {
 glyphname = "smallhightahcomb-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-177,1557,l),
 (-156,1630,o),
@@ -32356,7 +32544,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-212,1610,l),
 (-220,1587,o),
@@ -32392,7 +32579,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-74,1789,l),
 (-45,1855,o),
@@ -32407,7 +32593,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-255,1799,l),
 (-255,1796,o),
@@ -32443,7 +32628,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-16,1922,l),
 (8,1974,o),
@@ -32458,7 +32642,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (-280,1938,l),
 (-280,1926,o),
@@ -32487,6 +32670,7 @@ unicode = (1557,57535,64448);
 },
 {
 glyphname = "yehsmallv-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32584,6 +32768,7 @@ unicode = 57383;
 },
 {
 glyphname = "yehsmallv-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32648,6 +32833,7 @@ unicode = 57384;
 },
 {
 glyphname = "yehsmallv-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32712,6 +32898,7 @@ unicode = 57385;
 },
 {
 glyphname = "yehsmallv-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32776,6 +32963,7 @@ unicode = 57414;
 },
 {
 glyphname = "yehsmallv-arab.init.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32840,6 +33028,7 @@ unicode = 57415;
 },
 {
 glyphname = "yehsmallv-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32904,6 +33093,7 @@ unicode = 57433;
 },
 {
 glyphname = "yehsmallv-arab.medi.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -32968,6 +33158,7 @@ unicode = 57442;
 },
 {
 glyphname = "kirghizyu-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33032,6 +33223,7 @@ unicode = 64483;
 },
 {
 glyphname = "kirghizyu-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33096,6 +33288,7 @@ unicode = (1737,64482);
 },
 {
 glyphname = "oe-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33160,6 +33353,7 @@ unicode = 64474;
 },
 {
 glyphname = "oe-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33224,6 +33418,7 @@ unicode = (1734,64473);
 },
 {
 glyphname = "u-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33288,6 +33483,7 @@ unicode = 64472;
 },
 {
 glyphname = "u-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33353,6 +33549,7 @@ unicode = (1735,64471);
 {
 color = (255,192,102,255);
 glyphname = "reh-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33368,7 +33565,6 @@ pos = (353,-507);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (610,602,l),
 (552,602,l),
@@ -33409,7 +33605,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (913,891,l),
 (447,891,l),
@@ -33434,6 +33629,7 @@ unicode = 57472;
 {
 color = (255,192,102,255);
 glyphname = "reh-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33449,7 +33645,6 @@ pos = (353,-507);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (610,201,l),
 (672,81,o),
@@ -33464,7 +33659,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (610,602,l),
 (552,602,l),
@@ -33505,7 +33699,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (877,32,l),
 (910,10,o),
@@ -33520,7 +33713,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (913,891,l),
 (447,891,l),
@@ -33544,6 +33736,7 @@ unicode = 57473;
 },
 {
 glyphname = "zain-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33608,6 +33801,7 @@ unicode = 57474;
 },
 {
 glyphname = "zain-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33672,6 +33866,7 @@ unicode = 57475;
 },
 {
 glyphname = "jeh-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33736,6 +33931,7 @@ unicode = 57476;
 },
 {
 glyphname = "jeh-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33800,6 +33996,7 @@ unicode = 57477;
 },
 {
 glyphname = "rreh-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33864,6 +34061,7 @@ unicode = 57478;
 },
 {
 glyphname = "rreh-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33928,6 +34126,7 @@ unicode = 57479;
 },
 {
 glyphname = "rehsmallvbelow-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -33992,6 +34191,7 @@ unicode = 57480;
 },
 {
 glyphname = "rehsmallvbelow-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34056,6 +34256,7 @@ unicode = 57481;
 },
 {
 glyphname = "ddal-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34120,6 +34321,7 @@ unicode = (1672,64392);
 },
 {
 glyphname = "ddal-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34184,6 +34386,7 @@ unicode = 64393;
 },
 {
 glyphname = "lamsmallv-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34248,6 +34451,7 @@ unicode = 1717;
 },
 {
 glyphname = "lamsmallv-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34312,6 +34516,7 @@ unicode = 57488;
 },
 {
 glyphname = "lamsmallv-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34376,6 +34581,7 @@ unicode = 57489;
 },
 {
 glyphname = "lamsmallv-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34440,12 +34646,12 @@ unicode = 57490;
 },
 {
 glyphname = "fullstop-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (660,0,l),
 (93,0,l),
@@ -34468,7 +34674,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (750,0,l),
 (25,0,l),
@@ -34484,6 +34689,7 @@ unicode = 1748;
 },
 {
 glyphname = "swashkaf-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34499,7 +34705,6 @@ pos = (1059,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1695,0,l),
 (1876,0,o),
@@ -34525,7 +34730,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (509,60,l),
 (330,60,o),
@@ -34564,7 +34768,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1696,0,l),
 (1966,0,o),
@@ -34590,7 +34793,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (626,500,l),
 (522,500,o),
@@ -34612,6 +34814,7 @@ unicode = 1706;
 },
 {
 glyphname = "swashkaf-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34627,7 +34830,6 @@ pos = (1059,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1695,0,l),
 (1831,0,o),
@@ -34662,7 +34864,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (509,60,l),
 (330,60,o),
@@ -34701,7 +34902,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1706,0,l),
 (1789,0,o),
@@ -34736,7 +34936,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (626,500,l),
 (522,500,o),
@@ -34758,6 +34957,7 @@ unicode = 57496;
 },
 {
 glyphname = "kaf-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34773,7 +34973,6 @@ pos = (420,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -34825,7 +35024,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -34860,6 +35058,7 @@ unicode = 57497;
 },
 {
 glyphname = "kaf-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -34875,7 +35074,6 @@ pos = (420,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -34936,7 +35134,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -34980,12 +35177,12 @@ unicode = 57504;
 },
 {
 glyphname = "extendedarabicindicfour-arab.locl";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (492,0,l),
 (549,15,l),
@@ -35025,7 +35222,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (414,0,l),
 (722,83,l),
@@ -35065,7 +35261,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (400,0,l),
 (738,91,l),
@@ -35098,12 +35293,12 @@ unicode = 57446;
 },
 {
 glyphname = "extendedarabicindicseven-arab.locl";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (239,68,l),
 (473,-26,o),
@@ -35139,7 +35334,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (305,58,l),
 (533,-6,o),
@@ -35175,7 +35369,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (343,52,l),
 (568,5,o),
@@ -35204,6 +35397,7 @@ unicode = 57447;
 },
 {
 glyphname = "yehsmallv-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35301,12 +35495,12 @@ unicode = 57606;
 },
 {
 glyphname = uE060;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -35339,7 +35533,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -35365,12 +35558,12 @@ unicode = 57440;
 },
 {
 glyphname = uE061;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -35412,7 +35605,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -35447,6 +35639,7 @@ unicode = 57441;
 },
 {
 glyphname = "peh-arab.init.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35511,6 +35704,7 @@ unicode = 57456;
 },
 {
 glyphname = "peh-arab.medi.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35575,6 +35769,7 @@ unicode = 57457;
 },
 {
 glyphname = "farsiyeh-arab.init.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35639,6 +35834,7 @@ unicode = 57458;
 },
 {
 glyphname = "farsiyeh-arab.medi.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35703,6 +35899,7 @@ unicode = 57459;
 },
 {
 glyphname = "yehsmallv-arab.init.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35767,6 +35964,7 @@ unicode = 57460;
 },
 {
 glyphname = "yehsmallv-arab.medi.3";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35831,6 +36029,7 @@ unicode = 57461;
 },
 {
 glyphname = uE076;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35846,7 +36045,6 @@ pos = (315,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -35889,7 +36087,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -35915,6 +36112,7 @@ unicode = 57462;
 },
 {
 glyphname = uE077;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -35930,7 +36128,6 @@ pos = (500,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -35982,7 +36179,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -36017,6 +36213,7 @@ unicode = 57463;
 },
 {
 glyphname = uE105;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -36030,7 +36227,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-136,c),
 (23,-114,o),
@@ -36060,7 +36256,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -36090,7 +36285,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-318,c),
 (51,-267,o),
@@ -36120,7 +36314,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-266,c),
 (166,-160,o),
@@ -36142,7 +36335,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -36172,7 +36364,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-266,c),
 (166,-160,o),
@@ -36202,7 +36393,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (182,-296,c),
 (182,-176,o),
@@ -36232,7 +36422,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-347,c),
 (53,-294,o),
@@ -36262,7 +36451,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (182,-296,c),
 (182,-176,o),
@@ -36285,6 +36473,7 @@ unicode = 57605;
 },
 {
 glyphname = uE108;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -36298,7 +36487,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-124,-123,c),
 (-108,-95,o),
@@ -36315,7 +36503,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (176,-45,c),
 (192,-18,o),
@@ -36332,7 +36519,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (80,-295,c),
 (96,-267,o),
@@ -36362,7 +36548,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-75,c),
 (11,-45,o),
@@ -36379,7 +36564,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (224,-75,c),
 (225,-45,o),
@@ -36396,7 +36580,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-313,c),
 (66,-272,o),
@@ -36426,7 +36609,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-103,-244,c),
 (-80,-205,o),
@@ -36443,7 +36625,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (154,-180,c),
 (177,-141,o),
@@ -36460,7 +36641,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (71,-390,c),
 (94,-351,o),
@@ -36490,7 +36670,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-156,c),
 (4,-96,o),
@@ -36507,7 +36686,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-156,c),
 (226,-96,o),
@@ -36524,7 +36702,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -36546,7 +36723,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-76,-102,c),
 (-76,-61,o),
@@ -36563,7 +36739,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (208,-101,c),
 (208,-60,o),
@@ -36580,7 +36755,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (66,-303,c),
 (66,-262,o),
@@ -36610,7 +36784,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-26,-176,c),
 (-26,-106,o),
@@ -36627,7 +36800,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-176,c),
 (226,-106,o),
@@ -36644,7 +36816,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -36674,7 +36845,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-35,-202,c),
 (-45,-126,o),
@@ -36691,7 +36861,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (185,-143,c),
 (165,-70,o),
@@ -36708,7 +36877,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (124,-332,c),
 (105,-260,o),
@@ -36738,7 +36906,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-119,-296,c),
 (-95,-256,o),
@@ -36755,7 +36922,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (143,-225,c),
 (166,-185,o),
@@ -36772,7 +36938,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (51,-417,c),
 (74,-378,o),
@@ -36802,7 +36967,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-35,-202,c),
 (-45,-126,o),
@@ -36819,7 +36983,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (185,-143,c),
 (165,-70,o),
@@ -36836,7 +36999,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (124,-332,c),
 (105,-260,o),
@@ -36866,7 +37028,6 @@ layerId = m009;
 name = "801";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-196,c),
 (4,-136,o),
@@ -36883,7 +37044,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-196,c),
 (226,-136,o),
@@ -36900,7 +37060,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -36930,7 +37089,6 @@ layerId = m010;
 name = "801 Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-196,c),
 (4,-136,o),
@@ -36947,7 +37105,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (226,-196,c),
 (226,-136,o),
@@ -36964,7 +37121,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (100,-374,c),
 (100,-311,o),
@@ -36994,7 +37150,6 @@ layerId = m011;
 name = "801 Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-103,-244,c),
 (-80,-205,o),
@@ -37011,7 +37166,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (154,-180,c),
 (177,-141,o),
@@ -37028,7 +37182,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (71,-390,c),
 (94,-351,o),
@@ -37051,6 +37204,7 @@ unicode = 57608;
 },
 {
 glyphname = zwj;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37082,6 +37236,7 @@ unicode = 8205;
 },
 {
 glyphname = lefttorightmark;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37113,6 +37268,7 @@ unicode = 8206;
 },
 {
 glyphname = righttoleftmark;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37144,6 +37300,7 @@ unicode = 8207;
 },
 {
 glyphname = zerowidthspace;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37175,6 +37332,7 @@ unicode = 8203;
 },
 {
 glyphname = hairspace;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37209,6 +37367,7 @@ unicode = 8202;
 },
 {
 glyphname = thinspace;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -37243,6 +37402,7 @@ unicode = 8201;
 },
 {
 glyphname = "dotlessbeh-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37258,7 +37418,6 @@ pos = (928,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (231,351,cs),
 (231,421,o),
@@ -37311,7 +37470,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (556,557,cs),
 (556,585,o),
@@ -37347,6 +37505,7 @@ unicode = 1646;
 },
 {
 glyphname = "lam_alefwasla-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37411,6 +37570,7 @@ unicode = 57609;
 },
 {
 glyphname = "lam_alefwasla-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37475,6 +37635,7 @@ unicode = 57616;
 },
 {
 glyphname = "lam_aleffathatan-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37539,6 +37700,7 @@ unicode = 57617;
 },
 {
 glyphname = "lam_aleffathatan-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37603,6 +37765,7 @@ unicode = 57618;
 },
 {
 glyphname = "lamsmallv_alef-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37630,7 +37793,6 @@ pos = (1048,196);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (407,1290,l),
 (348,1287,l),
@@ -37687,7 +37849,6 @@ pos = (1077,-24);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (602,1360,l),
 (152,1336,l),
@@ -37715,6 +37876,7 @@ unicode = 57619;
 },
 {
 glyphname = "lamsmallv_alef-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37742,7 +37904,6 @@ pos = (1048,196);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (407,1290,l),
 (348,1287,l),
@@ -37808,7 +37969,6 @@ pos = (1077,-24);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (602,1360,l),
 (152,1336,l),
@@ -37845,6 +38005,7 @@ unicode = 57620;
 },
 {
 glyphname = "lamsmallv_alef-arab.isol.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37872,7 +38033,6 @@ pos = (1048,196);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (404,1383,l),
 (346,1379,l),
@@ -37929,7 +38089,6 @@ pos = (1077,-24);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (593,1529,l),
 (142,1505,l),
@@ -37957,6 +38116,7 @@ unicode = 57621;
 },
 {
 glyphname = "lamsmallv_alef-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -37984,7 +38144,6 @@ pos = (1048,196);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (404,1383,l),
 (346,1379,l),
@@ -38050,7 +38209,6 @@ pos = (1077,-24);
 ref = "vowelsignsmallvcomb-arab";
 },
 {
-closed = 1;
 nodes = (
 (593,1529,l),
 (142,1505,l),
@@ -38087,6 +38245,7 @@ unicode = 57622;
 },
 {
 glyphname = "lamsmallv_alefmaddaabove-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38175,6 +38334,7 @@ unicode = 57623;
 },
 {
 glyphname = "lamsmallv_alefmaddaabove-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38263,6 +38423,7 @@ unicode = 57624;
 },
 {
 glyphname = "lamsmallv_highhamzaalef-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38351,6 +38512,7 @@ unicode = 57632;
 },
 {
 glyphname = "lamsmallv_highhamzaalef-arab.medi";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38439,6 +38601,7 @@ unicode = 57633;
 },
 {
 glyphname = "lamsmallv_alefhamzabelow-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38527,6 +38690,7 @@ unicode = 57634;
 },
 {
 glyphname = "lamsmallv_alefhamzabelow-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38615,6 +38779,7 @@ unicode = 57635;
 },
 {
 glyphname = "lamsmallv_alefwasla-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38687,6 +38852,7 @@ unicode = 57636;
 },
 {
 glyphname = "lamsmallv-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38759,6 +38925,7 @@ unicode = 57637;
 },
 {
 glyphname = "lamsmallv_aleffathatan-arab.isol";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38831,6 +38998,7 @@ unicode = 57638;
 },
 {
 glyphname = "lamsmallv_aleffathatan-arab.fina";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -38903,12 +39071,12 @@ unicode = 57640;
 },
 {
 glyphname = "extendedarabicindiczero-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (359,465,cs),
 (359,276,o),
@@ -38925,7 +39093,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (418,465,cs),
 (418,619,o),
@@ -38956,7 +39123,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (300,531,cs),
 (300,280,o),
@@ -38973,7 +39139,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (615,531,cs),
 (615,604,o),
@@ -39004,7 +39169,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (238,568,cs),
 (238,282,o),
@@ -39021,7 +39185,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (674,568,cs),
 (674,609,o),
@@ -39045,12 +39208,12 @@ unicode = 57776;
 },
 {
 glyphname = "extendedarabicindicone-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (765,0,l),
 (765,681,l),
@@ -39081,7 +39244,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (960,0,l),
 (960,761,l),
@@ -39112,7 +39274,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1044,0,l),
 (1044,807,l),
@@ -39136,12 +39297,12 @@ unicode = 57777;
 },
 {
 glyphname = "extendedarabicindictwo-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (506,927,c),
 (496,1055,o),
@@ -39194,7 +39355,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (673,1070,c),
 (663,1161,o),
@@ -39247,7 +39407,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (741,1151,c),
 (732,1221,o),
@@ -39293,12 +39452,12 @@ unicode = 57778;
 },
 {
 glyphname = "extendedarabicindicthree-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1252,1046,cs),
 (1256,1162,o),
@@ -39373,7 +39532,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1456,1073,cs),
 (1461,1203,o),
@@ -39448,7 +39606,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1457,1089,cs),
 (1463,1226,o),
@@ -39516,12 +39673,12 @@ unicode = 57779;
 },
 {
 glyphname = "extendedarabicindicfour-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (310,934,c),
 (300,1059,o),
@@ -39587,7 +39744,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (523,1171,c),
 (514,1226,o),
@@ -39653,7 +39809,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (607,1295,cs),
 (604,1315,o),
@@ -39712,12 +39867,12 @@ unicode = 57780;
 },
 {
 glyphname = "extendedarabicindicfive-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (618,1304,c),
 (580,1256,l),
@@ -39744,7 +39899,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (937,60,cs),
 (844,60,o),
@@ -39787,7 +39941,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (667,1557,c),
 (453,1304,l),
@@ -39814,7 +39967,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (980,323,cs),
 (935,323,o),
@@ -39857,7 +40009,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (668,1652,c),
 (353,1282,l),
@@ -39884,7 +40035,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (970,474,cs),
 (950,474,o),
@@ -39920,12 +40070,12 @@ unicode = 57781;
 },
 {
 glyphname = "extendedarabicindicsix-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (922,732,o),
 (786,696,o),
@@ -39977,7 +40127,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (911,960,o),
 (790,942,o),
@@ -40029,7 +40178,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (906,1041,o),
 (746,1029,o),
@@ -40074,12 +40222,12 @@ unicode = 57782;
 },
 {
 glyphname = "extendedarabicindicseven-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1190,1311,c),
 (1138,1340,l),
@@ -40113,7 +40261,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1360,1381,c),
 (1085,1498,l),
@@ -40147,7 +40294,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1428,1421,c),
 (1028,1588,l),
@@ -40174,12 +40320,12 @@ unicode = 57783;
 },
 {
 glyphname = "extendedarabicindiceight-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1190,22,l),
 (982,378,o),
@@ -40213,7 +40359,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1360,100,l),
 (1080,709,o),
@@ -40247,7 +40392,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1428,145,l),
 (1108,899,o),
@@ -40274,12 +40418,12 @@ unicode = 57784;
 },
 {
 glyphname = "extendedarabicindicnine-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (998,784,l),
 (899,713,o),
@@ -40297,7 +40441,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (998,711,c),
 (998,0,l),
@@ -40331,7 +40474,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (900,953,l),
 (856,925,o),
@@ -40349,7 +40491,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (882,620,c),
 (882,0,l),
@@ -40383,7 +40524,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (833,1037,l),
 (817,1032,o),
@@ -40401,7 +40541,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (788,567,c),
 (788,0,l),
@@ -40428,12 +40567,12 @@ unicode = 57785;
 },
 {
 glyphname = "arabicindiczero-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (566,433,l),
 (700,298,l),
@@ -40456,7 +40595,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (487,538,l),
 (750,275,l),
@@ -40479,7 +40617,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (413,598,l),
 (750,261,l),
@@ -40495,6 +40632,7 @@ unicode = 57792;
 },
 {
 glyphname = "arabicindicone-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -40547,6 +40685,7 @@ unicode = 57793;
 },
 {
 glyphname = "arabicindictwo-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -40599,6 +40738,7 @@ unicode = 57794;
 },
 {
 glyphname = "arabicindicthree-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -40649,12 +40789,12 @@ unicode = 57795;
 },
 {
 glyphname = "arabicindicfour-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (642,737,l),
 (478,703,o),
@@ -40711,7 +40851,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (551,774,l),
 (417,698,o),
@@ -40768,7 +40907,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (413,811,l),
 (339,728,o),
@@ -40818,12 +40956,12 @@ unicode = 57796;
 },
 {
 glyphname = "arabicindicfive-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (734,-5,l),
 (1046,-5,o),
@@ -40841,7 +40979,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (700,1239,cs),
 (998,1239,o),
@@ -40873,7 +41010,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (781,-11,l),
 (989,-11,o),
@@ -40891,7 +41027,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (750,1074,cs),
 (931,1074,o),
@@ -40923,7 +41058,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (778,-14,l),
 (926,-14,o),
@@ -40941,7 +41075,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (750,979,cs),
 (864,979,o),
@@ -40966,12 +41099,12 @@ unicode = 57797;
 },
 {
 glyphname = "arabicindicsix-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1076,-3,c),
 (1126,29,l),
@@ -41005,7 +41138,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1020,-42,c),
 (1292,124,l),
@@ -41039,7 +41171,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (958,-65,c),
 (1357,178,l),
@@ -41066,6 +41197,7 @@ unicode = 57798;
 },
 {
 glyphname = "arabicindicseven-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -41118,6 +41250,7 @@ unicode = 57799;
 },
 {
 glyphname = "arabicindiceight-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -41170,6 +41303,7 @@ unicode = 57800;
 },
 {
 glyphname = "arabicindicnine-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -41222,12 +41356,12 @@ unicode = 57801;
 },
 {
 glyphname = "extendedarabicindicfour-arab.locl.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (461,0,l),
 (518,15,l),
@@ -41267,7 +41401,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (400,0,l),
 (708,83,l),
@@ -41307,7 +41440,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (382,0,l),
 (721,91,l),
@@ -41340,12 +41472,12 @@ unicode = 57808;
 },
 {
 glyphname = "extendedarabicindicseven-arab.locl.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (307,69,l),
 (542,-25,o),
@@ -41381,7 +41513,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (409,58,l),
 (638,-6,o),
@@ -41417,7 +41548,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (439,53,l),
 (664,5,o),
@@ -41446,12 +41576,12 @@ unicode = 57809;
 },
 {
 glyphname = "percentsign-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (341,-11,l),
 (1105,1221,l),
@@ -41460,7 +41590,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (317,1146,cs),
 (284,1146,o),
@@ -41477,7 +41606,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1083,207,cs),
 (1050,207,o),
@@ -41508,7 +41636,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (525,-29,l),
 (1192,1350,l),
@@ -41517,7 +41644,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (405,1341,cs),
 (303,1341,o),
@@ -41534,7 +41660,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1095,449,cs),
 (992,449,o),
@@ -41565,7 +41690,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (531,-39,l),
 (1142,1424,l),
@@ -41574,7 +41698,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (356,1452,cs),
 (214,1452,o),
@@ -41591,7 +41714,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1002,587,cs),
 (860,587,o),
@@ -41615,12 +41737,12 @@ unicode = 57825;
 },
 {
 glyphname = "thousandsseparator-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (633,-208,l),
 (656,-195,l),
@@ -41651,7 +41773,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (672,-321,l),
 (765,-270,l),
@@ -41682,7 +41803,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (247,-386,l),
 (381,-313,l),
@@ -41706,12 +41826,12 @@ unicode = 57826;
 },
 {
 glyphname = "decimalseparator-arab.tnum";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (551,-402,l),
 (897,360,l),
@@ -41734,7 +41854,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (656,-431,l),
 (1038,412,l),
@@ -41757,7 +41876,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (378,-447,l),
 (781,442,l),
@@ -41773,12 +41891,12 @@ unicode = 57827;
 },
 {
 glyphname = uE1E4;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1158,520,l),
 (342,520,l),
@@ -41801,7 +41919,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1186,476,l),
 (314,476,l),
@@ -41824,7 +41941,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1203,450,l),
 (297,450,l),
@@ -41840,6 +41956,7 @@ unicode = 57828;
 },
 {
 glyphname = uE130;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -41853,7 +41970,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-80,-50,l),
 (0,-130,l),
@@ -41875,7 +41991,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-47,0,l),
 (-47,-83,l),
@@ -41897,7 +42012,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-170,-120,l),
 (0,-289,l),
@@ -41919,7 +42033,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (-130,0,l),
 (-130,-249,l),
@@ -41933,7 +42046,6 @@ nodes = (
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-47,0,l),
 (-47,-83,l),
@@ -41955,7 +42067,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-130,0,l),
 (-130,-249,l),
@@ -41977,7 +42088,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-177,0,l),
 (-177,-344,l),
@@ -41992,12 +42102,12 @@ unicode = 57648;
 },
 {
 glyphname = uE2C3;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -42030,7 +42140,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -42056,12 +42165,12 @@ unicode = 58051;
 },
 {
 glyphname = uE2C4;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -42103,7 +42212,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -42138,6 +42246,7 @@ unicode = 58052;
 },
 {
 glyphname = "keheh-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -42153,7 +42262,6 @@ pos = (500,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -42199,7 +42307,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-85,255,o),
@@ -42245,7 +42352,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -42274,6 +42380,7 @@ unicode = 57649;
 },
 {
 glyphname = "keheh-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -42289,7 +42396,6 @@ pos = (500,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -42345,7 +42451,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-85,255,o),
@@ -42401,7 +42506,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -42440,6 +42544,7 @@ unicode = 57650;
 },
 {
 glyphname = "gaf-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -42537,6 +42642,7 @@ unicode = 57651;
 },
 {
 glyphname = "gaf-arab.medi.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -42634,6 +42740,7 @@ unicode = 57652;
 },
 {
 glyphname = parenleft;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -42647,7 +42754,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (304,-170,l),
 (233,-78,o),
@@ -42680,7 +42786,6 @@ width = 882;
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (465,-170,l),
 (377,-94,o),
@@ -42714,6 +42819,7 @@ unicode = 40;
 },
 {
 glyphname = parenright;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -42727,7 +42833,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (9,-170,l),
 (92,-80,o),
@@ -42760,7 +42865,6 @@ width = 882;
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (113,-170,l),
 (207,-87,o),
@@ -42794,6 +42898,7 @@ unicode = 41;
 },
 {
 glyphname = period;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -42807,7 +42912,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (551,0,l),
 (98,0,l),
@@ -42822,7 +42926,6 @@ width = 649;
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (312,0,l),
 (175,0,l),
@@ -42845,7 +42948,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (498,0,l),
 (126,0,l),
@@ -42861,6 +42963,7 @@ unicode = 46;
 },
 {
 glyphname = colon;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 associatedMasterId = m004;
@@ -42874,7 +42977,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (550,0,l),
 (98,0,l),
@@ -42883,7 +42985,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (550,650,l),
 (98,650,l),
@@ -42898,7 +42999,6 @@ width = 649;
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (312,0,l),
 (175,0,l),
@@ -42907,7 +43007,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (312,650,l),
 (176,650,l),
@@ -42930,7 +43029,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (498,0,l),
 (126,0,l),
@@ -42939,7 +43037,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (498,650,l),
 (126,650,l),
@@ -42955,12 +43052,12 @@ unicode = 58;
 },
 {
 glyphname = uE004;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -42993,7 +43090,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-86,255,o),
@@ -43026,7 +43122,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -43052,12 +43147,12 @@ unicode = 57348;
 },
 {
 glyphname = uE005;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -43099,7 +43194,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,340,l),
 (-86,255,o),
@@ -43141,7 +43235,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,500,l),
 (-89,369,o),
@@ -43176,6 +43269,7 @@ unicode = 57349;
 },
 {
 glyphname = uE001;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -43191,7 +43285,6 @@ pos = (800,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1119,191,l),
 (1150,33,o),
@@ -43263,7 +43356,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1087,159,l),
 (1115,40,o),
@@ -43335,7 +43427,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1221,140,l),
 (1248,43,o),
@@ -43390,6 +43481,7 @@ unicode = 57345;
 },
 {
 glyphname = uE008;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -43405,7 +43497,6 @@ pos = (800,-721);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1289,514,c),
 (460,157,l),
@@ -43465,7 +43556,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1119,593,c),
 (576,443,l),
@@ -43525,7 +43615,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1021,639,c),
 (643,566,l),
@@ -43568,12 +43657,12 @@ unicode = 57352;
 },
 {
 glyphname = uE009;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -43603,7 +43692,6 @@ layerId = m000;
 name = "Thin Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-136,c),
 (23,-114,o),
@@ -43633,7 +43721,6 @@ layerId = m001;
 name = "Thin Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (66,-101,c),
 (66,-60,o),
@@ -43663,7 +43750,6 @@ layerId = m002;
 name = "ExtraBold Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-283,c),
 (42,-241,o),
@@ -43693,7 +43779,6 @@ layerId = m003;
 name = "ExtraBold Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (130,-235,c),
 (130,-144,o),
@@ -43723,7 +43808,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-256,c),
 (166,-150,o),
@@ -43753,7 +43837,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (182,-311,c),
 (183,-192,o),
@@ -43783,7 +43866,6 @@ layerId = m008;
 name = "ExtraBlack Dots3";
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,-367,c),
 (53,-314,o),
@@ -43813,7 +43895,6 @@ layerId = m007;
 name = "ExtraBlack Dots2";
 shapes = (
 {
-closed = 1;
 nodes = (
 (166,-311,c),
 (166,-192,o),
@@ -43836,12 +43917,12 @@ unicode = 57353;
 },
 {
 glyphname = uE011;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (171,862,l),
 (559,1335,l),
@@ -43863,7 +43944,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (523,962,l),
 (935,1468,l),
@@ -43885,7 +43965,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (675,1108,l),
 (1094,1614,l),
@@ -43900,6 +43979,7 @@ unicode = 57361;
 },
 {
 glyphname = "gaf-arab.ss02";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -43964,6 +44044,7 @@ unicode = 57362;
 },
 {
 glyphname = "gaf-arab.fina.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -44028,6 +44109,7 @@ unicode = 57363;
 },
 {
 glyphname = "gaf-arab.init.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -44092,6 +44174,7 @@ unicode = 57364;
 },
 {
 glyphname = "gaf-arab.medi.2";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -44156,12 +44239,12 @@ unicode = 57365;
 },
 {
 glyphname = "reh_farsiyeh_alef_lam_hamza-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2540,-77,l),
 (2572,-71,l),
@@ -44178,7 +44261,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1738,-119,l),
 (1738,-34,l),
@@ -44187,7 +44269,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1315,1453,l),
 (1890,1513,l),
@@ -44253,7 +44334,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (2656,327,l),
 (2883,377,l),
@@ -44270,7 +44350,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1743,-156,l),
 (1743,206,l),
@@ -44279,7 +44358,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1026,1524,l),
 (2171,1633,l),
@@ -44338,12 +44416,12 @@ unicode = 57653;
 },
 {
 glyphname = "teh_waw_meem_alef_noon-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (4531,60,l),
 (4450,54,o),
@@ -44362,7 +44440,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (4222,-263,o),
 (4023,-475,o),
@@ -44390,7 +44467,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (4225,60,l),
 (3933,60,l),
@@ -44406,7 +44482,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3187,221,o),
 (3140,56,o),
@@ -44426,7 +44501,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2716,822,o),
 (2577,645,o),
@@ -44458,7 +44532,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2203,0,l),
 (2203,60,l),
@@ -44475,7 +44548,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (870,668,l),
 (870,769,l),
@@ -44484,7 +44556,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (5026,973,l),
 (5026,1058,l),
@@ -44493,7 +44564,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1315,1353,l),
 (1861,1410,l),
@@ -44541,7 +44611,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (4884,500,l),
 (4795,369,o),
@@ -44560,7 +44629,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (4290,-59,o),
 (4244,-60,o),
@@ -44588,7 +44656,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (4324,495,l),
 (4261,495,l),
@@ -44604,7 +44671,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3149,520,o),
 (3109,490,o),
@@ -44624,7 +44690,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2728,1140,o),
 (2573,876,o),
@@ -44656,7 +44721,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2401,0,l),
 (2401,500,l),
@@ -44673,7 +44737,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1011,861,l),
 (1011,1232,l),
@@ -44682,7 +44745,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (5567,1039,l),
 (5567,1401,l),
@@ -44691,7 +44753,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1126,1484,l),
 (2300,1596,l),
@@ -44732,12 +44793,12 @@ unicode = 57654;
 },
 {
 glyphname = "teh_waw_meem_alef_noon_hamza-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (739,668,l),
 (739,769,l),
@@ -44746,7 +44807,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3242,0,l),
 (3235,-227,o),
@@ -44829,7 +44889,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3476,973,l),
 (3476,1058,l),
@@ -44838,7 +44897,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2975,56,l),
 (2782,56,o),
@@ -44871,7 +44929,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (566,861,l),
 (566,1232,l),
@@ -44880,7 +44937,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3609,0,l),
 (3605,-138,o),
@@ -44963,7 +45019,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3690,1039,l),
 (3690,1401,l),
@@ -44972,7 +45027,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3076,490,l),
 (3059,490,o),
@@ -44998,12 +45052,12 @@ unicode = 57655;
 },
 {
 glyphname = "teh_waw_meem_alef_noon_hamza_hamza-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (739,968,l),
 (739,1069,l),
@@ -45012,7 +45066,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3142,400,l),
 (3135,173,o),
@@ -45095,7 +45148,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3376,1273,l),
 (3376,1358,l),
@@ -45104,7 +45156,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2875,456,l),
 (2682,456,o),
@@ -45137,7 +45188,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (566,1061,l),
 (566,1432,l),
@@ -45146,7 +45196,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3509,300,l),
 (3505,162,o),
@@ -45229,7 +45278,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (3590,1239,l),
 (3590,1601,l),
@@ -45238,7 +45286,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (2976,790,l),
 (2959,790,o),
@@ -45264,12 +45311,12 @@ unicode = 57656;
 },
 {
 glyphname = "teh_waw_meem_alef_noon_hamza_hamza_hamza-arab.init.1";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (499,60,l),
 (351,60,o),
@@ -45294,7 +45341,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1182,1126,l),
 (1182,1211,l),
@@ -45317,7 +45363,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (578,500,l),
 (568,500,o),
@@ -45342,7 +45387,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1311,1103,l),
 (1311,1465,l),
@@ -45358,12 +45402,12 @@ unicode = 57657;
 },
 {
 glyphname = uE140;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (500,60,l),
 (351,60,o),
@@ -45402,7 +45446,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (579,500,l),
 (568,500,o),
@@ -45434,12 +45477,12 @@ unicode = 57664;
 },
 {
 glyphname = "reh_farsiyeh_alef_lam_hamza_hamza-arab.init";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1068,88,l),
 (1068,88,l),
@@ -45453,7 +45496,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1575,373,l),
 (1601,432,o),
@@ -45517,7 +45559,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (1018,88,l),
 (1018,88,l),
@@ -45531,7 +45572,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (1525,373,l),
 (1551,432,o),
@@ -45588,12 +45628,12 @@ unicode = 57665;
 },
 {
 glyphname = "dal_period_alefhamzabelow-arab.ss04";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (300,673,l),
 (300,897,l),
@@ -45619,7 +45659,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (363,612,l),
 (363,81,l),
@@ -45659,7 +45698,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (226,687,l),
 (226,835,l),
@@ -45685,7 +45723,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (561,423,l),
 (561,303,l),
@@ -45725,7 +45762,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (183,709,l),
 (183,814,l),
@@ -45751,7 +45787,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (587,446,l),
 (587,363,l),
@@ -45784,6 +45819,7 @@ unicode = 57666;
 },
 {
 glyphname = "highhamza-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
@@ -45836,12 +45872,12 @@ unicode = 1652;
 },
 {
 glyphname = uE010;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-305,0,l),
 (-259,116,l),
@@ -45871,7 +45907,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-197,10,l),
 (-112,221,l),
@@ -45894,6 +45929,7 @@ unicode = 57360;
 },
 {
 glyphname = "smallhighdotlessheadofkhahcomb-arab";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -45913,7 +45949,6 @@ pos = (0,1550);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-29,1833,l),
 (65,1853,o),
@@ -45966,7 +46001,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-77,1866,l),
 (69,1866,o),
@@ -45998,6 +46032,7 @@ unicode = 1761;
 },
 {
 glyphname = arabichamzacomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46017,7 +46052,6 @@ pos = (0,2179);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,1709,l),
 (212,1878,l),
@@ -46073,7 +46107,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,1800,l),
 (219,1975,l),
@@ -46129,7 +46162,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,1852,l),
 (223,2031,l),
@@ -46164,6 +46196,7 @@ unicode = 57856;
 },
 {
 glyphname = arabichamzabelowcomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46183,7 +46216,6 @@ pos = (0,-965);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-212,-965,l),
 (212,-796,l),
@@ -46239,7 +46271,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-219,-1071,l),
 (219,-896,l),
@@ -46295,7 +46326,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-223,-1131,l),
 (223,-953,l),
@@ -46330,6 +46360,7 @@ unicode = 57857;
 },
 {
 glyphname = arabicfathacomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46349,7 +46380,6 @@ pos = (0,1860);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-224,1706,l),
 (223,1799,l),
@@ -46385,7 +46415,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-231,1828,l),
 (231,1924,l),
@@ -46421,7 +46450,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-235,1891,l),
 (236,1990,l),
@@ -46436,6 +46464,7 @@ unicode = 57858;
 },
 {
 glyphname = arabickasracomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46455,7 +46484,6 @@ pos = (0,-641);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-224,-641,l),
 (223,-548,l),
@@ -46491,7 +46519,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-231,-737,l),
 (231,-641,l),
@@ -46527,7 +46554,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-235,-800,l),
 (235,-701,l),
@@ -46542,6 +46568,7 @@ unicode = 57859;
 },
 {
 glyphname = arabicdammacomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46561,7 +46588,6 @@ pos = (0,2177);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-278,1709,l),
 (98,1752,l),
@@ -46579,7 +46605,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (114,2104,cs),
 (176,2087,o),
@@ -46622,7 +46647,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-305,1828,l),
 (94,1875,l),
@@ -46640,7 +46664,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (89,2196,cs),
 (123,2186,o),
@@ -46683,7 +46706,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-320,1894,l),
 (92,1943,l),
@@ -46701,7 +46723,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (74,2246,cs),
 (93,2241,o),
@@ -46723,6 +46744,7 @@ unicode = 57860;
 },
 {
 glyphname = arabicdammatancomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46742,7 +46764,6 @@ pos = (0,2177);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-311,1669,l),
 (170,1722,l),
@@ -46771,7 +46792,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (186,2073,cs),
 (248,2058,o),
@@ -46814,7 +46834,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-269,1804,l),
 (157,1850,l),
@@ -46843,7 +46862,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (120,2174,c),
 (171,2179,o),
@@ -46886,7 +46904,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-241,1888,l),
 (153,1930,l),
@@ -46915,7 +46932,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (135,2236,c),
 (153,2231,o),
@@ -46937,6 +46953,7 @@ unicode = 57861;
 },
 {
 glyphname = arabicshaddacomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -46956,7 +46973,6 @@ pos = (0,1975);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (32,1754,o),
 (74,1729,o),
@@ -47021,7 +47037,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (45,1858,o),
 (84,1845,o),
@@ -47086,7 +47101,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (48,1921,o),
 (85,1911,o),
@@ -47130,6 +47144,7 @@ unicode = 57862;
 },
 {
 glyphname = arabicalefcomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47149,7 +47164,6 @@ pos = (0,2014);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-24,2014,l),
 (-24,1709,l),
@@ -47185,7 +47199,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-74,2174,l),
 (-75,1825,l),
@@ -47221,7 +47234,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-104,2265,l),
 (-104,1891,l),
@@ -47236,6 +47248,7 @@ unicode = 57863;
 },
 {
 glyphname = "alefcomb-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47327,6 +47340,7 @@ unicode = 57864;
 },
 {
 glyphname = arabicsukuncomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47346,7 +47360,6 @@ pos = (0,2135);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1709,cs),
 (129,1709,o),
@@ -47363,7 +47376,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2086,cs),
 (102,2086,o),
@@ -47407,7 +47419,6 @@ layerId = m005;
 name = ExtraBold;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1825,cs),
 (147,1825,o),
@@ -47424,7 +47435,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2164,cs),
 (63,2164,o),
@@ -47468,7 +47478,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,1891,cs),
 (157,1891,o),
@@ -47485,7 +47494,6 @@ nodes = (
 );
 },
 {
-closed = 1;
 nodes = (
 (0,2228,cs),
 (40,2228,o),
@@ -47508,6 +47516,7 @@ unicode = 57865;
 },
 {
 glyphname = arabicfathatancomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47608,6 +47617,7 @@ unicode = 57872;
 },
 {
 glyphname = arabickasratancomb.rlig;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47708,6 +47718,7 @@ unicode = 57873;
 },
 {
 glyphname = "smallhighdotlessheadofkhahcomb-arab.rlig";
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47727,7 +47738,6 @@ pos = (0,1550);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-29,1833,l),
 (65,1853,o),
@@ -47780,7 +47790,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-77,1866,l),
 (69,1866,o),
@@ -47812,6 +47821,7 @@ unicode = 57874;
 },
 {
 glyphname = uE213;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47876,6 +47886,7 @@ unicode = 57875;
 },
 {
 glyphname = uE214;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -47940,6 +47951,7 @@ unicode = 57876;
 },
 {
 glyphname = uE215;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48004,6 +48016,7 @@ unicode = 57877;
 },
 {
 glyphname = uE216;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48068,6 +48081,7 @@ unicode = 57878;
 },
 {
 glyphname = uE217;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48132,6 +48146,7 @@ unicode = 57879;
 },
 {
 glyphname = uE218;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48196,6 +48211,7 @@ unicode = 57880;
 },
 {
 glyphname = uE219;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48211,7 +48227,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -48254,7 +48269,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-0.25,500,l),
 (-89.25,369,o),
@@ -48280,6 +48294,7 @@ unicode = 57881;
 },
 {
 glyphname = uE220;
+lastChange = "1904-01-01 00:00:00";
 layers = (
 {
 anchors = (
@@ -48295,7 +48310,6 @@ pos = (198,0);
 layerId = m004;
 shapes = (
 {
-closed = 1;
 nodes = (
 (0,60,l),
 (-80,54,o),
@@ -48347,7 +48361,6 @@ layerId = m006;
 name = ExtraBlack;
 shapes = (
 {
-closed = 1;
 nodes = (
 (-0.25,500,l),
 (-89.25,369,o),
@@ -48782,5 +48795,5 @@ value = UKWN;
 );
 unitsPerEm = 2304;
 versionMajor = 2;
-versionMinor = 500;
+versionMinor = 520;
 }

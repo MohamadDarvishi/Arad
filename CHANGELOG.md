@@ -1,5 +1,13 @@
 # Arad Changelog
 
+
+## 2.5.2
+
+۵ دی ۱۴۰۵
+
+- یک باگ مربوط به فونت های استاتیک برطرف شد. : https://github.com/MohamadDarvishi/Arad/issues/9
+
+
 ## 2.5.1
 
 ۱۵ مهر ۱۴۰۵
